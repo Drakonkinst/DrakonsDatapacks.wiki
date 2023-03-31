@@ -2,9 +2,11 @@
 
 **Playable Classes** are a collection of datapacks that adds custom player classes to the game. Inspired by the [Origins mod](https://www.curseforge.com/minecraft/mc-mods/origins), these classes transform vanilla gameplay with **unique strengths and weaknesses**.
 
-## [Enderman](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderman)
-
-The **Enderman** has powerful and chaotic **teleportation** powers, as well as the ability to pick up any block **without breaking it**. However, they cannot enter water and have a chance to teleport involuntarily upon being hit!
+* [Enderman](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderman)
+* [Witch](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_witch)
+* [Vampire](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_vampire)
+* [Symbiote](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_symbiote)
+* [Midas](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_midas)
 
 ## [Witch](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_witch)
 
