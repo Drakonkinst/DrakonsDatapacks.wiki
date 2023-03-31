@@ -8,6 +8,10 @@
 * [Symbiote](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_symbiote)
 * [Midas](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_midas)
 
+## [Enderman](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderman)
+
+The **Enderman** has powerful and chaotic **teleportation** powers, as well as the ability to pick up any block **without breaking it**. However, they cannot enter water and have a chance to teleport involuntarily upon being hit!
+
 ## [Witch](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_witch)
 
 A powerful spellcaster and master of the arcane, the **Witch** can brew potions in a Cauldron to grant them **additional effects**. They can also cast **magical spells** at the cost of experience levels. However, they are **shunned** by all villages and become extremely weak without experience levels to fuel their power!
