@@ -2,11 +2,11 @@
 
 **Playable Classes** are a collection of datapacks that adds custom player classes to the game. Inspired by the [Origins mod](https://www.curseforge.com/minecraft/mc-mods/origins), these classes transform vanilla gameplay with **unique strengths and weaknesses**.
 
-* [Enderman](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderman)
-* [Witch](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_witch)
-* [Vampire](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_vampire)
-* [Symbiote](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_symbiote)
-* [Midas](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_midas)
+* [Enderman](#enderman)
+* [Witch](#witch)
+* [Vampire](#vampire)
+* [Symbiote](#symbiote)
+* [Midas](#midas)
 
 ## [Enderman](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderman)
 
