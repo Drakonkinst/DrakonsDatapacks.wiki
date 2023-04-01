@@ -1,6 +1,6 @@
 # Playable Classes: Transform Your Playstyles
 
-**Playable Classes** are a collection of datapacks that adds custom player classes to the game. Inspired by the [Origins mod](https://www.curseforge.com/minecraft/mc-mods/origins), these classes transform vanilla gameplay with **unique strengths and weaknesses**.
+**Playable Classes** are a collection of datapacks that add custom player classes to the game. Inspired by the [Origins mod](https://www.curseforge.com/minecraft/mc-mods/origins), these classes transform vanilla gameplay with **unique strengths and weaknesses**.
 
 * [Enderman](#enderman)
 * [Witch](#witch)
