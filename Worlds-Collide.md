@@ -112,7 +112,7 @@ In addition, **experience can be stored in your Ender Chest** and kept safe even
 * Boots with Feather Falling can no longer trample crops.
 * Creatures that die in a Campfire appropriately drop their cooked meat variants.
 
-## Seasonal Features
+## Seasonal Events
 
 ### Valentine's (February)
 
