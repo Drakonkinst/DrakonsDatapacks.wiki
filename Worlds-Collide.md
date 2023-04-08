@@ -49,7 +49,7 @@ In addition, **experience can be stored in your Ender Chest** and kept safe even
 
 * Phantoms are disabled. Sleep is for the weak
 * **Chickens no longer spontaneously lay Eggs.** Instead, breeding Chicken produces a random number of Eggs (instead of live birth, which Chicken should not be able to do). Chance for Eggs to spawn baby Chicken are increased to balance this out.
-* **[Shiny Toes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_shiny_toe)**: A fearsome mini-boss known as the **Shiny Toe** roams among the Zombie Horde.
+* **[Shiny Toes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_shiny_toe)**: A fearsome mini-boss known as the **Shiny Toe** roams among the undead horde.
 * **[Improved Squids](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_improved_squids)**: Squids blind you in self-defense when attacked! Glow Squids also make you glow temporarily.
 * Several features related to pets and mounts:
   * **[Pet Transfer](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_pet_transfer)**: Pet ownership can be transferred to other players.
