@@ -8,6 +8,10 @@
 * [Symbiote](#symbiote)
 * [Midas](#midas)
 
+Utilities:
+
+* [Umbrella](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_umbrella)
+
 ## [Enderman](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderman)
 
 The **Enderman** has powerful and chaotic **teleportation** powers, as well as the ability to pick up any block **without breaking it**. However, they cannot enter water and have a chance to teleport involuntarily upon being hit!
