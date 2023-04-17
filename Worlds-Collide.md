@@ -91,7 +91,7 @@ In addition, **experience can be stored in your Ender Chest** and kept safe even
 * New crafting recipes are available:
   * Blue Ice can be decompressed into Packed Ice, which in turn can be decompressed normal Ice.
   * Damaged and Chipped Anvils can be repaired by one level by surrounding them with Iron Ingots.
-  * Coal and Charcoal can be ground into Black Dye.
+  * Charcoal (though not Coal) can be ground into Black Dye.
   * Rotten Flesh can be smelted very slowly into Rabbit Hide (which can be crafted into Leather). This works with both Furnaces and Campfires!
   * Chain Armor is craftable with a combination of Iron Ingots and Iron Nuggets, for those looking to add more style to their outfit.
   * Bundles are craftable with Rabbit Hide and String. (Note that this is an *experimental feature*, and Mojang may rework this item—possibly making your items inaccessible—in the future!)
