@@ -41,7 +41,7 @@ In addition, **experience can be stored in your Ender Chest** and kept safe even
 * Only half of players in the Overworld are required to sleep to skip the night.
 * Upon death, dropped items take 30 minutes to despawn instead of 5 minutes.
   * If they despawn or are destroyed, there is a chance for lost items to re-appear for purchase at **Wandering Traders**.
-* This server replaces Vanilla advancements with **[BlazeandCave's Advancements](https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-1-12/)**, which provide new gameplay challenges.
+* This server replaces Vanilla advancements with [BlazeandCave's Advancements](https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-1-12/), which provide new gameplay challenges. See **[this list](https://github.com/Drakonkinst/DrakonsDatapacks/wiki/BlazeandCave-Advancements-List)** for a full list of these advancements.
 * Snow layers can pile up into full blocks of Snow over time.
   * Break Snow one layer at a time by right-clicking them with a shovel.
 
