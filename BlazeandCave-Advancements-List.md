@@ -1,0 +1,1015 @@
+# Advancement List
+
+This advancement list is taken directly from the BlazeandCave Advancements datapack code. Since the Worlds Collide server uses this datapack and the datapack site does not have up-to-date documentation, you can view the advancements and their descriptions here. Use `Ctrl-F` to look for a specific advancement.
+
+## Statistics
+
+- **Big Spender**: Trade with villagers 500 times
+- **Supersonic**: Fly 100km with elytra
+- **Pig Training**: Ride 100m on a pig
+- **I Like Trains**: Ride 10km in a minecart
+- **Olympic Athlete**: Swim 10km
+- **Cupid**: Breed 500 animals
+- **Horse Training**: Ride 1km on a horse
+- **Sneaky Snitch**: Sneak 100m
+- **Your legs must be tired**: Sprint 250km
+- **XP Grinder**: Reach 300 experience levels
+- **Sheriff Firearm**: Ride 10km on a horse
+- **Marathon**: Sprint 42.195km
+- **Minecart Rider**: Ride 1km in a minecart
+- **Taking It In Stride**: Ride 100m on a Strider
+- **STONKS!**: Trade with villagers 2500 times
+- **Kill or be Killed**: Defeat 25,000 mobs
+- **Pirate Captain**: Sail 10km in a boat
+- **Ancient Kung Fu Master**: Sneak 10km
+- **Boing, Boing**: Jump 10,000 times
+- **Novice Enchanter**: Enchant 10 items
+- **Level Up**: Reach 30 experience levels
+- **Elderly Enchanter**: Enchant 250 items
+- **Scourge of the West**: Ride 50km on a horse
+- **Overlevelling**: Reach 100 experience levels
+- **Luxury Cruise**: Sail 1km in a boat
+- **Global Railway Network**: Ride 50km in a minecart
+- **I enjoy long walks & playing MC**: Walk 250km
+- **Frequent Flyer**: Fly 1000km with elytra
+- **Laps in the pool**: Swim 1km
+- **Sailor of the Seven Seas**: Sail 50km in a boat
+- **Who Needs Boats?**: Ride 1km on a Strider
+- **The First Night**: Survive the first night in your brand new world
+- **Two By Two**: Breed 2500 animals
+- **Who needs cars?**: Walk 50km
+- **Mob Hunter**: Defeat 250 mobs
+- **This Ride Is Lit, Yo!**: Ride 10km on a Strider
+- **Natural Sprinter**: Sprint 10km
+- **65**: Walk 1000km. The statistics tab shall no longer be the grindy super challenges tab
+- **The Parrots and the Bats**: Breed 100 animals
+- **Jumping Jacks**: Jump 100,000 times
+- **The Haggler**: Trade with villagers 100 times
+- **Out for a stroll**: Walk 10km
+- **Black Belt Ninja**: Sneak 1km
+- **Journeyman Enchanter**: Enchant 50 items
+- **Happy New Year!**: Play for a whole Minecraft year
+- **Bloodthirsty**: Defeat 2500 mobs
+- **Spring in your step**: Jump 1000 times
+- **Passing the Time**: Play for 100 days
+- **Statistics**: If your numbers go up, you're having more fun
+- **Olympic Gold Medallist**: Swim 50km
+- **Lightning McPig**: Ride 10km on a pig
+- **Take to the Skies**: Fly 10km with elytra
+- **Snout 500**: Ride 1km on a pig
+
+## BlazeandCave's Advancements
+
+- **Nether Milestone**: Complete every advancement in the Nether tab
+- **Super Challenges Milestone**: Complete every advancement in the Super Challenges tab. Good luck with this one ;)
+- **Animal Milestone**: Complete every advancement in the Animal tab
+- **Advancement Legend**: Complete every single advancement in BlazeandCave's Advancements Pack
+- **Building Milestone**: Complete every advancement in the Building tab
+- **Statistics Milestone**: Complete every advancement in the Statistics tab
+- **Monsters Milestone**: Complete every advancement in the Monsters tab
+- **Time to Farm!**: Use planks and sticks to make a hoe
+- **Time to Strike!**: Use planks and sticks to make a sword
+- **Time to Mine!**: Use planks and sticks to make a pickaxe
+- **Farming Milestone**: Complete every advancement in the Farming tab
+- **Potions Milestone**: Complete every advancement in the Potions tab
+- **End Milestone**: Complete every advancement in the End tab
+- **Getting Wood**: Attack a tree until a block of wood pops out
+- **Adventure Milestone**: Complete every advancement in the Adventure tab
+- **Time to Chop!**: Use planks and sticks to make an axe
+- **Biomes Milestone**: Complete every advancement in the Biomes tab
+- **Weaponry Milestone**: Complete every advancement in the Weaponry tab
+- **Mining Milestone**: Complete every advancement in the Mining tab
+- **Enchanting Milestone**: Complete every advancement in the Enchanting tab
+- **BlazeandCave's Advancements**: Loads of brand new advancements for your Minecraft world!
+- **Redstone Milestone**: Complete every advancement in the Redstone tab
+- **Time to Dig!**: Use planks and sticks to make a shovel
+
+## Weaponry
+
+- **Who ya gonna call?**: Kill a ghast using a firework's explosion
+- **Artillery**: Have nine loaded crossbows in your hotbar. All set!
+- **Viking**: Attack a mob using an axe
+- **Poseidon vs. Hades**: Hunt all types of nether creatures with your trident
+- **The Mighty Hunter**: Hunt all types of land animals with your bow
+- **Bombs Away!**: Use gunpowder and sand to craft TNT
+- **Flying Colors**: Apply a banner (with no patterns) to your shield
+- **Bow Spammer**: Attack a mob by bow-spamming
+- **Diemonds!**: Hit a mob with diamonds
+- **Pyrotechnic**: Craft a firework of every shape and additional effect
+- **Egging, Dude!**: Vandalise something with eggs
+- **The Aquatic Hunter**: Hunt all types of aquatic creatures with your trident
+- **There it goes…**: Kill a mob at the bottom of the world from the build limit using any kind of projectile
+- **Explosive Fire**: Load your crossbow with a firework
+- **Pig Fishing Tournament**: Pull a pig using a fishing rod
+- **Fireworks Display**: Use gunpowder and paper to craft fireworks
+- **There's yolk on my head**: Catapult an egg onto a zombie's head
+- **Indiana Jones**: Pull a monster using a fishing rod
+- **Half Heart Life**: Be on half a heart of health for a minute
+- **That is so fletch!**: Craft a fletching table
+- **Master Shieldsman**: Deflect an attack from every hostile monster
+- **Slapfish**: Slap a mob across the face with a fish
+- **Rock, Paper, Shears!**: Beat a zombie at rock, paper, shears
+- **X-Bow**: Craft a crossbow using stick, spider string, iron and a hook
+- **Inspector Gadget**: Kill a zombie while holding a spyglass
+- **Revenge!**: Blow up a creeper with TNT
+- **Demolitions Expert**: Blow up every hostile mob with TNT
+- **Backfire**: Kill a Blaze using a Blaze Rod while both you and it are on fire
+- **Axeman**: Attack a mob using all six types of axes
+- **Snowball Fight**: The spirit of Christmas... quickly drowned out by a battle
+- **Spleaf**: Kill a mob using a shovel while both of you are standing on a Big Dripleaf
+- **Point Blank**: Shoot a mob from point-blank range
+- **Shield Luck**: Protect yourself from an enemy's attack with your shield
+- **Shovel Knight**: Hit a mob using all six types of shovels
+- **My eyes!**: Kill a mob using a firework's explosion
+- **Sir Knight**: Use planks and iron to craft a shield
+- **King of the Sea**: Kill a drowned using a trident from at least 30 metres
+- **Loser!**: Die twice within ten seconds
+- **It's time consuming**: Kill something using a clock
+- **Expelliarmus!**: Hit a mob with a stick
+- **Weaponry**: Weapons of choice for combat
+- **When Pigs Finally Fly**: Pull a pig from 25 blocks below you and watch it go
+- **Multiclassed**: Hit a mob with every type of weapon
+- **A snowball's chance in hell**: Defeat a Blaze using snowballs
+
+## Enchanting
+
+- **Armor for the masses**: Obtain every protection related enchantment
+- **Librarian**: Build some bookshelves for your enchanting table
+- **Master Sniper**: Create a bow with all possible enchantments at max level
+- **Bow down to me!**: Obtain Power V
+- **Do A Barrel Roll!**: Use Riptide to give yourself a boost
+- **Over-Overkill**: Deal sixteen hearts of damage in a single melee blow
+- **This name sounds cooler**: Name your Diamond Sword 'Diamond Edge'
+- **Master Enchanter**: Obtain every enchantment at their max level throughout your enchanting career
+- **Like a Cat**: Obtain boots enchanted with Feather Falling
+- **Master Miner**: Create a pickaxe with all possible enchantments at max level
+- **Boomerang**: Turn your trident into a boomerang by getting Loyalty on it
+- **I'll be back**: Name your bow 'Terminator'
+- **Master Armorer**: Create a full suit of armor with all possible enchantments at max level
+- **Scuba Gear**: Obtain every water related enchantment
+- **Master Knight**: Create a sword with all possible enchantments at max level
+- **Super Efficient**: Obtain Efficiency V
+- **God of Thunder**: Name your Trident with Loyalty III and Channeling 'Mjolnir'
+- **Master Axeman**: Create an axe with all possible enchantments at max level
+- **Like a Ninja**: Find the Swift Sneak enchantment on an Enchanted Book in an Ancient City
+- **Knocking Your Socks Off**: Obtain Knockback and Punch enchantments
+- **Needle Sharp**: Obtain Sharpness V
+- **Pick Like Silk**: Use a Silk Touch enchanted pickaxe to obtain diamond ore as a block
+- **Complete Enchanter**: Obtain every enchantment throughout your enchanting career
+- **A rather pointy fence post**: Enchant a wooden sword with Sharpness V. Not really the best weapon, but it could be a minor annoyance to someone
+- **Silent But Deadly**: Sneak and sprint on sculk with Speed II while wearing Swift Sneak III leggings. Try saying that six times swiftly
+- **Let It Go!**: Using Frost Walker boots, walk on frozen water over a deep ocean
+- **Heavy Metal**: Craft an anvil
+- **Master Arbalist**: Create a crossbow with all possible enchantments at max level
+- **Unbreakable**: Obtain Mending on an item
+- **Zeus**: Obtain Channeling on a trident
+- **Master Farmer**: Create a hoe with all possible enchantments at max level
+- **Baron of Blacksmiths**: Get a stack of regular, chipped and damaged Anvils
+- **Bane of one-shotting spiders**: Obtain Bane of Arthropods V
+- **Newton's Flaming Laser Sword**: Have a diamond sword with Fire Aspect II
+- **To Infinity And Beyond!**: Obtain Infinity on a bow
+- **Master Digger**: Create a shovel with all possible enchantments at max level
+- **Machine Bow**: Fire a crossbow as rapidly as possible
+- **Master Fisher**: Create a fishing rod with all possible enchantments at max level
+- **Handmade Blinding**: Wear a carved pumpkin enchanted with Curse of Binding
+- **Fiery**: Obtain every fire related enchantment
+- **Master Tridenteer**: Create a trident with all possible enchantments at max level
+- **Magical Stockpile**: Obtain a full stack of bottles of enchanting
+- **Curses!**: Obtain both types of curses
+- **Fortunate Son**: Obtain Fortune III
+- **Enchanting**: Enchant items to give them magical abilities
+- **Overkill**: Deal eight hearts of damage in a single melee blow
+- **Gotta Go Fast!**: Obtain the Soul Speed enchantment from a Bastion or bartering with Piglins
+- **Undead Slayer**: Obtain Smite V
+- **Shotbow**: Shoot three arrows at once with a crossbow
+
+## Biomes
+
+- **The Mighty Jungle**: Go for a safari in the jungle
+- **Edge of the Jungle**: Enter a Modified Jungle Edge - the rarest biome in Minecraft
+- **The sea calls you...**: Find an ocean
+- **Tarzan**: Swing (or climb) on some vines
+- **Ten Thousand Blocks**: Travel at least 10,000 blocks from the centre of the world in any direction.
+- **Qinling**: Breed a rare brown panda
+- **Flipper**: Give a Dolphin something to play with
+- **Boatception**: Get in a boat within a shipwreck
+- **No Reefing!**: Collect all colors of coral blocks, plants and fans (including dead ones)
+- **Top of the World**: Place scaffolding to the world limit
+- **Barbearian**: It may be illegal to hunt polar bears in real life, but not in Minecraft
+- **Overgrown!**: Discover every overgrown biome
+- **Simba**: Breed a baby ocelot
+- **Cargo Carrier**: Ride a Boat with a Chest in it
+- **Titanic**: Find a shipwreck in an iceberg biome
+- **This Snow is Snowier**: Fall into some Powder Snow
+- **Dive Bomb**: Dive into water from a cliff at least 50 blocks tall
+- **Construction Worker**: Craft and use some scaffolding
+- **X Marks the Spot**: Use a treasure map to find Buried Treasure
+- **Spike Ice!**: Break down an ice spike using a silk touch pickaxe
+- **Pushed Around**: Enter a bubble column
+- **In a Pickle**: Collect some sea pickles from a coral reef
+- **Warm Feet**: Discover every dry biome
+- **The Great Blocky Reef**: Come across a coral reef in the ocean
+- **Moskstraumen**: Construct a Conduit in the ocean
+- **Dolphin Dasher**: Get a speed boost from your friendly underwater companions
+- **For you, my sweet**: Pick a flower for someone special
+- **Thin Ice!**: Use a silk touch pickaxe to pick up some ice blocks
+- **Zoologist**: Breed two pandas to get a baby panda
+- **Boaty McBoatface**: Craft and ride a boat to sail on the high seas
+- **Cold Feet**: Discover every snowy biome
+- **We’re Going on a Bear Hunt**: Get hunted by a Polar Bear
+- **Enchanted Forest**: Find a flower forest
+- **Bamboom!**: Break down some bamboo
+- **Everybody Loves Ice!**: Obtain a stack of every type of ice in your inventory
+- **So Long & Thanks For The Fish**: Get murdered by dolphins
+- **Atlantis?**: Explore some Underwater Ruins
+- **Powder-full**: Pick up some Powder Snow in a Bucket
+- **Thick Ice!**: Craft or mine a blue ice block from an iceberg
+- **Lion Hunter**: Feed an Ocelot fish to try and gain its trust
+- **Kilometre Walk**: Travel at least 1000 blocks from the centre of the world in any direction.
+- **Echolocation**: Feed a dolphin fish to have it lead you to treasure
+- **Just a sample**: Collect some coral from a coral reef
+- **Ahoy!**: Come across a sunken ship
+- **Kung Fu Panda!**: Get beaten up by an angry panda
+- **Captain America**: Get completely frozen inside two blocks of Powder Snow for a loooong time.
+- **Smooth Operator**: Slip and slide on some ice
+- **One with the forest**: Discover every forest biome
+- **Voyage**: A hundred kilometres!
+- **Sleep with the Fishes**: Spend a day underwater
+- **Free Diver**: Stay underwater for 2 minutes
+- **Pandamonium**: Feed cake to every type of panda
+- **Flower Power**: Collect all types of flowers
+- **There's a zombie on the lawn**: Find a sunflower plains
+- **Biomes**: All around the world!
+- **Wet Feet**: Discover every water biome
+- **High Feet**: Discover every mountain biome
+- **Just Keep Swimming**: Go for a swim
+
+## Challenges
+
+- **All the Items!**: Obtain all the items!
+- **All the Blocks!**: Obtain all the blocks!
+- **Death From All**: Get killed by every mob that can kill you. (Ignore in hardcore mode)
+- **Rise of the Skeletons**: Obtain a stack of Skeleton Skulls
+- **The World Is Ending**: Summon ten withers at once
+- **Farlander**: Travel all the way to the border of the world
+- **The Devil's Distance**: Use the Nether to travel 666km in the Overworld
+- **I'm in Space!**: Levitate up a distance of 256 blocks
+- **Dragon vs Wither: Pre-Sequel**: Defeat the Wither while wearing a Dragon head... without touching the ground
+- **Telescopic**: Look at every mob using a Spyglass, each from at least 25 blocks away
+- **Hearts of the Stack**: Collect 64 Hearts of the Sea
+- **Riddle Me This**: The first is to smith a compass that vanishes
+- **Abyss Lord**: Obtain a stack of Conduits
+- **Warlock**: Obtain a stack of Beacons
+- **A Million Blocks Away**: Travel a million blocks away from spawn
+- **Immortal**: Fill your entire inventory with Totems of Undying
+- **Endergeddon**: Send every mob to the End... and kill them all there
+- **Potion Master**: Kill every mob in the game with splash potions
+- **Stack All the Items!**: Obtain a stack of all the items!
+- **Stack All the Blocks!**: Obtain a stack of all the blocks!
+- **I am Loot!**: Open up every type of loot chest
+- **Nuclear Fusion**: Strike every mob that can transform with lightning at once
+- **Highway to Hell**: Send every mob to the Nether... and kill them all there
+- **Dragon vs Dragon II**: Defeat the Ender Dragon while wearing a dragon head... without touching the ground
+- **Explorer of Worlds**: Discover every biome in every dimension
+- **Global Vaccination**: Cure a zombie villager of every profession... from every biome
+- **We're in the endgame now**: Construct a village in the End and defend it from a raid
+- **Creepergeddon**: Obtain a stack of Creeper Heads
+- **Constellation**: Collect 64 nether stars
+- **The Perfect Run**: Summon the Ender Dragon, the Wither, and a Raid within thirty seconds of each other, then defeat all of them without taking damage
+- **Stockbroker**: Trade with every profession from every biome type
+- **Ad Astra**: Reach an altitude of 10,000 blocks above the world
+- **Zombie Apocalypse**: Obtain a stack of Zombie Heads
+- **Dragon Army**: Obtain a stack of Ender Dragon Heads
+- **Ultimate Enchanter**: Obtain every enchantment at every level throughout your enchanting career
+- **Biological Warfare**: Kill every mob in the game with lingering potions
+- **Super Challenges**: Good luck completing... any of these ;)
+
+## Redstone
+
+- **Mobile Explosion**: Put TNT in a minecart
+- **Noteworthy**: Play every possible instrument on a Note Block
+- **Powerful Light**: Craft and place a redstone torch
+- **Pressure Detector**: Use a pressure plate to craft a detector rail
+- **Space Dropper**: Craft a dropper for item transportation
+- **Moving Parts**: Craft a piston so you can push things
+- **Engineer**: Craft all types of redstone component
+- **Solar Power**: Craft a daylight sensor
+- **Mozart**: Craft a note block
+- **Travelling Bard**: Play a Note Block in every type of biome
+- **Click!**: Place and push a button
+- **Fuel Engine**: Craft a Minecart with Furnace and use coal or charcoal to send it chugging
+- **Dispense With This**: Construct a dispenser
+- **Leveraging Synergy**: Flick a lever
+- **Quartz Miner**: Mine enough nether quartz to craft a stack of quartz blocks
+- **Target Acquired**: Put up a Target for archery practise
+- **Sticky Parts**: Craft a sticky piston so you can pull things
+- **Observer Buddy**: Craft an observer
+- **Space Hopper**: Craft a hopper for item transportation
+- **Target Practise**: Hit a Target with all types of projectiles
+- **Bling Plate**: Dine in style! (No, not really)
+- **Metal Plate**: Dinner time!
+- **Electric Rails**: Making furnace minecarts completely useless
+- **On A Rail**: Travel by Minecart in a straight line to at least 1 km from where you started
+- **Moving Moving Storage**: Put a hopper in a minecart
+- **All Aboard!**: Craft and board a Minecart for railway journeys
+- **Troll Chest**: Trigger a trapped chest. Good for trolling your friends!
+- **Master Engineer**: Craft a stack of all types of redstone component
+- **Comparing Comparator**: Craft a redstone comparator
+- **Repeating Repeater**: Craft a redstone repeater for delaying signals
+- **Take Notes**: Tune a Note Block through every possible note
+- **Railwayman**: Craft a stack of all the different types of rails
+- **Tripping Over**: Place a line of string between two tripwire hooks, and trigger it
+- **Quirky Quartz**: Mine Nether Quartz from the Nether
+- **Under Pressure**: Step on a pressure plate
+- **Redstone**: Cracking contraptions
+- **Moving Storage**: Put a chest in a minecart
+
+## Adventure
+
+- **Mapmaker**: Craft or trade an empty map
+- **I just want to make toast!**: Name a bunny 'Toast'
+- **Traveller**: Travel to every type of village and trade with a villager in each
+- **Travelling Merchant**: Trade with a Wandering Trader
+- **And make it double!**: Play a jukebox near some Allays, then give one an Amethyst Shard and see what happens!
+- **Witchcraft**: Find a witch hut in a swamp
+- **MURDERER!**: Kill a villager
+- **Filthy Rich**: Make 64 emeralds
+- **Nerds Never Die**: Name a Piglin Brute 'Technoblade'
+- **I am Ravager, hear me ROAR!**: Have a Ravager slam into your shield
+- **It's So Beast-Like!**: Slay a Ravager in a raid
+- **Filthy Stinkin' Rich**: Make 64 emerald blocks
+- **Guardian Destroyer**: Collect a stack of prismarine shards and crystals
+- **Heeere's Johnny!**: Kill a Vindicator in a Woodland Mansion
+- **Ghostbuster!**: Bust a Vex summoned by an Evoker
+- **All chained up**: Trade for a piece of chain armor from an armorer villager
+- **Raidin' Master**: Discover every structure type
+- **Lilypad Hatter**: Breed and trade with a swamp villager
+- **Workaholic**: Craft a stack of all the villager job site blocks
+- **The Shielding**: A shield does no better than a locked door
+- **Budget Vex**: Give an Allay an Iron Sword
+- **Mapmaker's Table**: Craft a cartography table with paper and planks
+- **Map Room**: Place a map in an item frame
+- **Evelyn Evergreen**: Have an Allay deliver Spruce Saplings to you while chopping down trees
+- **The one and true Johnny**: Defeat Johnny
+- **Oh, look, it dings!**: Ring a bell in a village
+- **Hey! You two should kiss!**: Use a Spyglass to look at two Villagers sitting in a Boat from at least 50 blocks away
+- **Undying Fandom**: Receive every type of gift from Villagers as a Hero of the Village
+- **I hereby dub thee...**: Obtain a name tag
+- **Veteran of the Village**: Attain the highest level of Hero of the Village
+- **Village Settler**: Trade for a new bell to establish a new village
+- **Tomb Raider**: Enter a jungle temple
+- **You are the Pillager**: Murder one of every villager profession with a crossbow
+- **Wololo!**: Defeat an Evoker in a Woodland Mansion
+- **Florist**: Trade for a flower from the Wandering Trader
+- **Superhero of the Village**: Defeat enough raid captains to obtain a stack of Ominous Banners
+- **Shady Deals**: Trade with a Wandering Trader while he is invisible
+- **Buy Low, Sell High**: Trade with a villager while under the Hero of the Village effect
+- **Riot Shield**: Deflect a Pillager's crossbow bolt
+- **Town Planner**: Craft and place every type of villager workstation
+- **Rekt!**: Get killed by a natural iron golem defending its village
+- **Now You’re Thinking With Portals**: Find a broken Nether Portal in the Overworld
+- **Your Daily Fix**: Use an Iron Ingot to repair a damaged Iron Golem
+- **Businessman**: Trade with every type of villager career
+- **We're being attacked!**: Trigger a Pillager Raid
+- **If only cats grew into kittens**: Breed two cats together to get a kitty!
+- **Do You Want to Trade?**: Find an NPC village
+- **The Deep End**: Defeat an Elder Guardian
+- **Music To My Ears**: Play a music disc in a jukebox
+- **Justice**: Kill each type of Illager with a single crossbow arrow
+- **Dry Spell**: Dry a sponge in a furnace
+- **Awards Ceremony**: Have an Allay present to you a trophy awarded from completing one of the advancements
+- **Grave Robber**: Enter a pyramid in a desert
+- **Deal's Off!**: Get spat at by one of the Trader Llamas
+- **Slenderman**: Defeat this terrifying monster
+- **Beethoven**: Craft a jukebox with planks and a diamond
+- **I'm not lost anymore!**: Right-click a banner with a map
+- **Rebuilding the Oceans**: Trade for a coral block from the Wandering Trader
+- **Overpowered**: Obtain a Notch Apple
+- **Retro Future Knight**: Trade for full suit of chain armor from an armorer villager
+- **Treasure Map**: Trade for an Explorer Map
+- **Master Trader**: Trade with every type of villager career at master level
+- **Allayance**: Rescue an Allay from a Pillager Outpost or Woodland Mansion and give it something to play with
+- **The Tribal Villagers**: Breed and trade with a jungle villager
+- **Laser Sharks!**: Defeat a Guardian
+- **Professional**: Trade with a villager at master level
+- **Feeling Ill**: Defeat every type of Illager as part of a raid
+- **Rare Candy Shop**: Trade for a Bottle o’ Enchanting from a Cleric
+- **Crazy Cat Lady**: Tame a stray cat in a village
+- **Sponge Miner**: Collect a stack of sponges from ocean monuments
+- **Prime Specimen**: Find Tall Grass or a Large Fern inside a village chest
+- **Diagon Allay**: Have an Allay deliver a potion to you in the Deep Dark
+- **Disc Jockey**: Listen to all the music discs
+- **Picador**: Hit a Ravager with a thrown trident
+- **Knowledge is Power**: Trade for an Enchanted Book
+- **House of Psychos**: Find a Woodland Mansion
+- **War is Coming**: Defeat enough Illager Patrol leaders to attain the highest level of Bad Omen
+- **What's Up, Doc?**: Turn a mob upside-down
+- **Out of Posts**: Enter a Pillager Outpost
+- **Sound the Alarm!**: Ring the bell with a hostile enemy in the village
+- **Spear Fishing**: Kill a Guardian with arrows
+- **Monumental**: Find an Ocean Monument
+- **Redemption Arc**: Befriend a Pillager that doesn’t have a crossbow
+- **Secret of the Igloo**: Find an igloo in a snowy tundra
+- **Nyan Sheep**: Nyan Nyan Nyan Nyan...
+
+## Mining
+
+- **Good For Your Bones**: Mine some Calcite encasing an Amethyst Geode
+- **Even MOAR Tools**: Craft a full diamond tools set
+- **Smokin' Hot**: Upgrade your furnace to a smoker using some logs
+- **Iron Man**: Wear a full suit of iron armor
+- **Monstrous Sacrifices**: Kill every hostile monster near a Sculk Catalyst
+- **The way to spawn**: Craft a compass in case you forgot where spawn is
+- **Hot Topic**: Construct a furnace out of eight stone blocks
+- **Dungeons and Spawners**: Open a chest in a dungeon deep underground
+- **Rock Bottom**: Dig down to the bottom of the world
+- **Flint Miner**: Mine a stack of flint
+- **Master Diamond Miner**: Mine enough diamond to make a stack of diamond blocks
+- **This is Mine Now!**: Find an abandoned mineshaft that was not dug out by you
+- **Echonomy**: Collect a stack of Echo Shards
+- **Lucky Break**: Survive a long fall with just a sliver of health remaining
+- **MOAR Broken Tools**: Break every single tool and weapon in the game
+- **Master Copper Miner**: Mine enough copper to make a stack of Copper Blocks
+- **The Mistake!**: Put Mending on a piece of golden armor and realise what you are doing in life
+- **G.I. Geode**: Find an Amethyst Geode and mine an Amethyst Cluster
+- **Called Shot**: Get struck by lightning while standing on a Lightning Rod
+- **Lush Hour**: Obtain a stack of all lush-related blocks
+- **Diamonds to you!**: Throw diamonds at another player or mob
+- **Tuff Stuff**: Mine some Tuff in the deep underground
+- **Seeing Red**: Mine some redstone from the deepest caves
+- **That's the point!**: Obtain some Pointed Dripstone from a Dripstone Cave
+- **Oresome!**: Mine a stack of every ore block
+- **Nananananananana...**: Accidentally hit a bat underground
+- **Strike a Light**: Craft Flint and Steel and use it to light the ground on fire
+- **Coal Miner**: Mine a stack of coal
+- **Living Like Kings**: Make yourself shiny with golden armor
+- **Emerald Miner**: Mine a stack of raw emerald ore
+- **Frigid Diversions**: Loot a chest inside an ice box in an Ancient City
+- **Master Iron Miner**: Mine enough iron to make a stack of iron blocks
+- **Dripstone Drop**: Survive a fall of at least 10 blocks onto some Pointed Dripstone
+- **Iconic Merchandising Prop**: Create a pickaxe of the highest calibre
+- **My work here is done**: Get caught in a cave-in of gravel
+- **Fossil Fuel**: Coal! As in dead dinosaurs!
+- **Obsidian Miner**: Mine a stack of obsidian. (This might take a while...)
+- **Pixel Perfect**: Use a Spyglass to stare at a bat from at least 50 blocks away
+- **Lichen Subscribe**: Use shears to obtain Glow Lichen from an underground cave
+- **This Dirt is Dirtier**: Dig through some Rooted Dirt beneath an Azalea Tree so you can find a Lush Cave
+- **Mineral Collection**: Craft every type of mineral block
+- **Iron Miner**: Mine a stack of Raw Iron
+- **Sly Copper: The Copper Heist**: Collect a stack of every oxidizing stage of Copper Block, Cut Copper, Cut Copper Slabs and Stairs, and the waxed variants of them all
+- **Chestful of Cobblestone**: Mine 1728 cobblestone, place it in a chest, then stand on it in victory
+- **Master Coal Miner**: Mine enough coal to make a stack of coal blocks
+- **Copper Miner**: Mine a stack of Raw Copper
+- **Bottom to Top**: Place every cave block at the very top of the world
+- **Leaflet Drop**: Fall through a Big Dripleaf
+- **The Incredible Sculk**: Collect a stack of all sculk-related blocks
+- **Meet The Flintstones**: Dig up some flint from a patch of gravel
+- **Particle Fan**: Obtain a Spore Blossom
+- **Spelunker**: Discover every cave biome
+- **9 to 5**: Collect enough Disc Fragments to craft another producer of mysterious sounds
+- **Vibe Check**: Use Silk Touch to pick up a Sculk Sensor or find one among Ancient City treasure
+- **What's the time, Mr Wolf?**: Time to clean your clocks! (Or, craft them!)
+- **Blind as a Bat**: Kill a Bat while under the blindness or darkness effect
+- **Stabcraft**: Do you like my sword sword
+- **Galileo Figaro**: Zoom in on something using a Spyglass
+- **Don’t Come a Copper!**: Craft some Cut Copper
+- **Rest in Pickaxes**: Break your first diamond pickaxe
+- **Deep Slate Nine**: Mine deep enough that the stone darkens
+- **Death Pointer**: Using Echo Shards found in Ancient Cities, craft a Recovery Compass
+- **Amethyst Miner**: Mine a stack of Amethyst Blocks, Amethyst Clusters, and every size of Amethyst Bud
+- **Where are all your clothes?**: Break every type of armor piece in the game
+- **Bulldozer**: Destroy a total of 10,000 blocks of stone
+- **Sculker Box**: Hold a Shulker Box that is completely filled with Sculk
+- **Renewable Energy**: Smelt wood trunks using charcoal to make more charcoal
+- **The Statue of Liberty**: Obtain a fully oxidized Block of Copper
+- **Mr. Bean**: Mine and craft a stack of Raw Iron, Copper and Gold Blocks
+- **Redstone Miner**: Mine enough redstone to craft a stack of redstone blocks
+- **The Block of Eternal Screaming**: Use Silk Touch to pick up a Sculk Shrieker
+- **Coppers and Robbers**: Smelt a Copper Ingot
+- **Eeuuwww!**: Get stuck in a cobweb
+- **Lapis Lazuli Miner**: Mine enough lapis lazuli to craft a stack of lapis lazuli blocks
+- **Moss Maker**: Use Bone Meal on Moss to spread its wonderful lushness across hard blocks of stone
+- **Diamond Miner**: Mine a stack of diamonds. Good luck!
+- **Master Gold Miner**: Mine enough gold to make a stack of gold blocks
+- **A Shiny Treat**: Eat some Glow Berries
+- **Bling Bling Gone**: Completely use up a golden pickaxe, and then seriously reevaluate your life choices
+- **Blackout**: Craft Tinted Glass using Glass and Amethyst Shards and use it to block out light
+- **Steals on Wheels**: Loot a minecart chest from an Abandoned Mineshaft
+- **Gold Mine!**: Find a mineshaft on the surface of a mesa biome
+- **Gold Miner**: Mine a stack of Raw Gold
+- **Cataclyst**: Kill a Wither near a Sculk Catalyst to unleash a large explosion of sculk
+- **Iggy**: Obtain an Azalea
+- **Aww it broke!**: Break your first tool
+- **Diamond Clad**: A full suit of diamond armor saves even more lives
+- **Shriek Forever After**: Trigger a Sculk Shrieker in the Deep Dark. Might not want to do that too many more times…
+- **Not Chicken McNuggets?**: Craft or find iron nuggets
+- **MOAR Tools**: Craft a stone pickaxe, axe, shovel and hoe
+- **Fallen Kingdom**: Find and enter an Ancient City deep underground
+- **Mining**: Dig underground, gather resources
+- **Gold Rush**: Strike gold and smelt it into a gold ingot
+- **Heart of Darkness**: Submerge yourself in complete darkness
+- **Budget Channeling**: Craft a Lightning Rod using Copper Ingots
+- **Bonfire Night**: Light every flammable block on fire
+- **DIAM- oh, wait, no.**: It's still useful for enchanting
+- **We've broken our last shovel**: Break all six types of shovels
+
+## End
+
+- **Extrabiologist**: Plant a chorus plant in the overworld for study
+- **In Your Face, Neil Armstrong**: Colonise the End with potato crops
+- **No! Don't let me leave, Murph!**: Travel so far into the End dimension you might as well be on another planet
+- **Anti-Gravity Generator**: Bring a shulker into the overworld and let it give you anti-gravity
+- **The Beginning**: Say goodbye to the Wither...
+- **Void Walker**: Explore every end biome
+- **Some Breakthrough**: Exhaust your elytra
+- **The Point of No Return**: Fall into the void
+- **Good Luck Getting This One**: Kill a baby Turtle, a Witch, a Phantom, an Elder Guardian and a Piglin Brute with one piercing arrow in The End
+- **Organizational Wizard**: Name a Shulker Box 'Blocks' for storing your blocks
+- **Event Horizon**: Survive void damage
+- **The Start of Something**: Craft your first ender crystal
+- **Dragon Shield**: Attempt to block the dragon's attacks
+- **The Actual End**: Get killed by an Enderman in The End
+- **Getting Chorus**: Attack a chorus tree until it collapses
+- **Dragon vs Dragon**: Kill the Ender Dragon while wearing a Dragon Head
+- **Shulker Breaker**: Collect a stack of shulker shells
+- **End Bricks!**: Craft end bricks from end stone
+- **What For?**: Craft 64 ender crystals
+- **Off With His Head!**: Collect a dragon's head from the bow of an end ship
+- **Purpurfect!**: Craft or collect purpur blocks, slabs, pillars and stairs
+- **Rocketman**: Fill your inventory with full stacks of firework rockets
+- **Shouldn't my shield levitate too?**: Block a Shulker's bullet with your shield
+- **Dogfight**: Kill a Skeleton or Stray while both you and it have levitation
+- **I'm Coming Back, Murph!**: Travel far into the End dimension
+- **Sky High**: Fly up beyond the world height limit
+- **The Void Frogs**: Lower a Frog into the void using a Slow Falling potion, then kill it so it becomes one with the void
+- **Cow Jumped Over The Moon**: Bring a cow from the Overworld to the End and then kill it
+- **Somewhere Over The Rainbow...**: Craft all 16 shulker box types
+- **A Wizard’s Breakfast**: Eat a stack of Chorus Fruit in one go
+- **Uh, Houston? We have a problem**: Fly up to a ridiculous height
+- **For Mother, Clarence**: Kill a shulker
+- **Portable Storage**: Use shulker shells to craft a shulker box
+- **Unending Hell**: Travel directly from the End to the Nether
+- **Ring of the End**: Defeat the Ender Dragon 20 times
+
+## Nether
+
+- **Gilded Miner**: Mine a stack of Gilded Blackstone from Bastion Remnants
+- **Ancient Restoration**: Rebuild and reactivate a Ruined Portal
+- **The Descent**: Dig down into the deepest depths of the Nether
+- **Welcome to Warp Zone!**: Craft every item made out of warped wood
+- **Bring Down The Beast**: Bring down a ghast with a sword
+- **Gilty!**: Mine some Gilded Blackstone from a Bastion Remnant
+- **This One’s Mine!**: Kill a Zombified Piglin that is riding a Strider and take its steed
+- **Limbo Walker**: Get above the roof in the nether
+- **I'm in Lava With You**: Hit something while you and it are in lava
+- **Anchorman**: Craft a Respawn Anchor using Crying Obsidian and Glowstone then place it down
+- **When Piglins Fly**: Give a piglin elytra then kill it
+- **Instant Mining**: Hold a Diamond or Netherite Pickaxe enchanted with Efficiency V while under the Haste II effect
+- **Diamonds Are Not Forever**: Use Gold Ingots and Netherite Scrap to make a Netherite Ingot
+- **Cultural Misunderstandings**: Slay a Piglin in battle... or an accidental incursion
+- **Burnt Right Into Your Soul**: Get caught on Soul Fire
+- **Ludicrous Speed!**: Achieve an absolutely insane speed by combining the Speed II effect, Dolphin’s Grace, Depth Strider III, Soul Speed III and sprinting
+- **The Nether's Shield**: Block some blaze fireballs
+- **Hot Spring**: Sit in water in the Nether
+- **The Struggle Nether Ends**: Place one of every nether block in The End
+- **Stem Research**: Attack a huge Nether Fungi until a stem pops out
+- **Nether Rock Collection**: Mine a stack of Netherrack, Basalt, Blackstone and Magma in the Nether
+- **Fire Blast Shield**: Block the explosion of a ghast's fireball
+- **Stepping on Legos**: Walk on some hot Magma Blocks in the Nether
+- **Fool Me Twice**: Completely use up a netherite hoe. Clearly you have chosen... poorly
+- **Seeing Stars**: Mine some glowstone dust from the nether
+- **Jenga**: Ride a Strider riding another Strider riding a boat riding a minecart
+- **Brute Force**: Defeat a Piglin Brute in a Bastion Remnant
+- **A Piglin's Best Friend**: Give a total of 500 gold to Piglins during your nether adventures
+- **Legend of Hell Chicken Riders**: Kill a chicken jockey in the nether
+- **Giddy Up!**: Punch a baby Hoglin that is being ridden by a baby Piglin
+- **From Whence It Came!**: Find a broken Nether Portal in the Nether
+- **Magma Cube Squisher**: Collect a stack of magma cream
+- **A Soul For A Soul**: Place down a Soul Campfire
+- **Quicksand**: You sink like quicksand and move slow like mud
+- **Et tu, Brute?**: Get murdered by Piglin Brutes
+- **Bobbleheads**: Breed two Striders using Warped Fungus
+- **Let Me Out!**: Stay in the Nether for twenty ingame days
+- **Hot Reels!**: Reel in a Strider using a Fishing Rod
+- **What a Fungi!**: Pick up Crimson or Warped Fungus
+- **Giant Floating Jellyfish**: Shoot down a ghast
+- **Holy Scrap!**: Smelt Ancient Debris into Netherite Scrap
+- **Ghast Slayer**: Collect a stack of ghast tears
+- **MOAR Upgraded Tools**: Craft a Netherite Pickaxe, Axe, Shovel and Hoe
+- **Master Netherite Miner**: Mine enough Ancient Debris to make a stack of Netherite Ingots (don’t worry, mining a stack of Netherite Blocks is optional in this datapack, I’m not that evil…)
+- **Netherite Miner**: Mine a stack of Ancient Debris
+- **We Got a Live One!**: Bring a Piglin into the Overworld then spare it from an eternity of zombification
+- **Whole Hog**: Get mauled by a Hoglin
+- **Hung, Drawn and Bartered**: Barter for every possible type of item with Piglins
+- **Inception**: Build a machine that can break a hole in the roof of the Nether
+- **Time to Fire Back**: Craft a stack of fire charges
+- **Nugget in a Biscuit**: Mine Nether Gold Ore for a pile of gold nuggets
+- **Don't Blink**: Climb on some Weeping Vines in a Crimson Forest
+- **Glows in the Dark**: Shoot a mob with a spectral arrow
+- **Basis of Brewing**: Harvest some nether wart from a nether fortress
+- **Polar Opposites**: Start freezing in the Nether
+- **Hell's Bells**: Ring a bell in the Nether
+- **What about Corruption Planks?**: Craft every item made out of crimson wood
+- **The Hunt Begins**: Kill a wither skeleton
+- **Glowstone Miner**: Mine or craft a stack of glowstone blocks
+- **Decaying Beauty**: Pick up some Wither Roses from the damage the Wither wrought on your world
+- **Electrifying Alliance**: Smite a ghast with lightning from the Overworld’s heavens
+- **Wub wub wub!**: Obtain the Pigstep music disc from a Bastion Remnant
+- **Twisted**: Climb on some Twisting Vines in a Warped Forest
+- **Soul Runnings!**: Step on Soul Sand with Netherite Boots enchanted with Soul Speed III
+- **Ender's Chest**: Craft an ender chest for some extra inventory space
+- **Netherite Mad Lad**: Be an absolute madlad and grind enough Ancient Debris to make a stack of Netherite Blocks (this is hidden and not required for Advancement Legend btw…)
+- **Blaze Extinguisher**: Collect a stack of blaze rods
+- **Dark Ages**: Mine Blackstone from a Basalt Deltas biome
+- **Lodes of Applications**: Create a Lodestone Compass in all three dimensions
+- **High Temperature Fluid Monster**: Kill a magma cube
+- **Spreading Corruption**: Place one of every nether block in the overworld
+- **Get a Lode Of This!**: Craft a Lodestone using Chiseled Stone Bricks and a Netherite Ingot
+- **I am Root**: Pick up some crimson or warped roots
+- **When Hoglins Breed**: Breed a baby Hoglin using Crimson Fungi
+- **The Tribal Snouts**: Kill a zombie pigman
+- **Zork Chop**: Bring a Hoglin into the Overworld to zombify it, then kill it for zorkchops
+- **Hell Botanist**: Gather a stack of every Nether plant
+- **Beacon Overlord**: Acquire every beacon-induced effect at once
+- **Roadhog**: Hunt a Hoglin for food
+- **Astrobrute**: Send a Piglin Brute to the End and kill it there before it zombifies
+
+## Farming
+
+- **The Pie**: Bake a pumpkin pie
+- **Spikey!**: Run into a cactus
+- **Write your thoughts**: Use a book, ink and a feather to craft a book and quill
+- **The Meloncholy Dane**: Craft a stack of melon blocks
+- **Not Today!**: Eat a poisonous potato
+- **Bapple!**: Crunch into an apple
+- **A Mangrove Grove**: Plant a Mangrove Propagule in a Grove biome
+- **Must be your birthday**: Eat 100 slices of cake
+- **Meat Lovers**: Eat every type of meat, even if uncooked or rotten
+- **Yay! Deadbush!**: Get a deadbush cause you're a noob
+- **Hot Chocolate**: Plant some cocoa in the nice steamy Nether
+- **Trimming the Treetops**: Use shears to obtain leaf blocks
+- **Care For the Environment**: Plant down a sapling
+- **Undersea Gardener**: Craft a stack of dried kelp blocks
+- **Ecologist**: Plant down all types of saplings
+- **Unmasked**: Shear the Pumpkin off of a Snow Golem to unveil their true face
+- **Squid Game**: Hunt enough Squids to collect a stack of Ink Sacs
+- **Castaway**: Eat nothing but dried kelp for three in-game days
+- **An amazing story!**: Finish writing in your book or get a book from another player
+- **Pumpa kungen!**: Carve a stack of pumpkins
+- **It's where nutella comes from**: Obtain some cocoa beans from a jungle
+- **I'm gonna be sick!**: Slurp every kind of suspicious stew
+- **The Lie**: Wheat, sugar, milk and eggs!
+- **It's full of ink**: Obtain some ink from hunting a squid
+- **Aquatic Biofuel**: Craft a dried kelp block for use as a great fuel source
+- **What's new with composting?**: Compost every type of compostable item in a Composter
+- **It's a cactus!**: Break down a cactus in a desert
+- **An Apple a Day**: Eat an Apple every day for 30 in-game days
+- **Scientific Inaccuracy**: Craft 9 melon slices back into a block that, when broken, will probably not give you all 9 slices back
+- **Come to the countryside!**: Plant every single type of crop on farmland
+- **Vegetarian**: Eat every type of fruit, vegetables, and any sort of plant matter
+- **A Gluttonous Diet**: Obtain a full stack of all the foods
+- **Mega Mushroom**: Grow a giant mushroom and then harvest it with silk touch
+- **Berry Nice!**: Pick and eat some sweet berries
+- **Die, Potato!**: Squash and eat a potato
+- **Bake Bread**: Grow wheat and use it to bake bread
+- **Sugar, Sugar**: Harvest some sugar cane from a river or ocean
+- **Natural Fertiliser**: Fill up a composter
+- **Disen Berry Berry Bad!**: Get stuck in a sweet berry bush. Oh, icky yucky goo!
+- **Hay there!**: Craft a stack of hay blocks
+- **Kelp me!**: Collect some kelp from an ocean
+- **Ultra Hardcore**: Craft and eat a normal golden apple
+- **Mushroom, Mushroom!**: Slurp some mushroom stew
+- **Foliage**: Use shears to pick up tall grass or ferns
+- **24 Carrot Gold**: Eat a golden carrot
+- **The Melon! The Melon! The Melon!**: Eat a melon. Be careful not to drop it over a cliff
+- **The garbage will do!**: Craft a composter using wooden slabs then place it
+- **Shrooms**: Gather both types of mushroom
+- **Olaf**: Do you want to build a snow golem?
+- **Naturally Carved**: Harvest some spooky pumpkins
+- **Souperman**: Beetroot soup gives you souperpowers!
+- **Me Love Cookie**: Bake some cookies... and then scoff them all yourself
+- **Suspicious Looking Stew**: Slurp some suspicious stew and pray you don't suddenly see giant flying eyeballs in the sky
+- **Full Stomach**: Fill both your hunger bar and saturation level
+- **Farming**: Hoe hoe hoe!
+- **One-course meal**: Use bone meal to grow a sapling into a tree
+- **Combine Harvester**: Use bone meal on everything that can be grown
+
+## Animal
+
+- **Horse Armorer**: Make horse armor out of dead horses (No, joking, any leather will do)
+- **Blackberry Market**: Trade some sweet berries to a Fox with an emerald in their mouth
+- **Fractal**: Put a Bundle in a Bundle in a Bundle in a Bundle in a Bundle… 16 layers deep
+- **A Horse in Shining Armor**: Find diamond horse armor
+- **Goat out of here!**: Slaughter a Goat
+- **Chicken Cooper**: Collect a stack of raw chicken and feathers
+- **Caprymphony**: Blow every type of Goat Horn
+- **Tickle Time!**: Pluck some feathers from a chicken
+- **Colorful Cavalry**: Dye 16 sets of leather horse armor each with one of the individual colors
+- **Blistering Barnacles!**: Get spat at by a llama
+- **Winnie the Pooh**: Drink some honey
+- **Birdkeeper**: Tame all parrot variants
+- **Aquarium**: Catch all four types of fish and set them free in an aquarium
+- **Going Down the Rabbit Hole**: Bring a rabbit to the bottom of the world, then kill it
+- **Humble Bundle**: Craft a Bundle using Rabbit Hide and String
+- **Sushi**: Eat some raw fish
+- **Mushroom Scientist**: Strike a mooshroom with lightning and see what happens
+- **Mary Had a Little Lamb...**: Breed two sheep to get a lamb
+- **Frog Family**: Breed two Frogs together using slimeballs
+- **Turtle Soldier**: Craft a full turtle shell
+- **Milkshroom**: Milk a mooshroom with a bowl to get mushroom stew
+- **Hey, look, Mom!**: Use sea grass to make a turtle lay some eggs
+- **Fuzzy Feet**: Craft all 16 colors of carpet
+- **Someone's been here before...**: Fish out a ratty old pair of boots
+- **Battle of the Bands**: Blow into a Goat Horn during a raid
+- **When Pigs Used to Fly**: Craft a carrot on a stick so you can ride a pig off a cliff
+- **In a hole there lived a Rabbit**: Collect a stack of raw rabbit and rabbit hide
+- **Puppies! Yipe!**: Breed two wolves together to get a puppy!
+- **Which came first?**: The chicken... or the egg??
+- **Honey, I'm Home!**: Craft a stack of honeycomb blocks for building a home out of
+- **Bunny Lover**: Breed a baby bunny of every variant
+- **So I got that going for me**: Breed two llamas with hay
+- **Rabbit Season**: Killing bunnies is cruel. Period.
+- **Grinding Nemo**: Skewer a tropical fish
+- **You Lead, I'll Follow**: Attach a lead to a llama to form a llama caravan
+- **So Good**: Can't beat it, can't beat it
+- **Llama Festival**: Sit on Llamas with all 16 colors of carpet. Getting off will reset your progress
+- **Nest, Quick!**: Collect a stack of empty bee nests
+- **Milk does your body good**: Take a swig swig swig swig
+- **Direct Fishing**: Catch a fish by directly skewering it with a sword
+- **Billy the Kid**: Breed two Goats together using Wheat
+- **Rainbow Collection**: Gather all 16 colors of wool
+- **Super Mooshroom**: Breed two stubborn mooshrooms together
+- **Loud and Proud**: Play a Goat Horn in the Deep Dark
+- **Treasure Hunter**: Fish out a piece of treasure
+- **Ya like jazz?**: Breed two bees using flowers
+- **Stay Calmer**: Tame a llama
+- **Lucky Charm**: Get a rabbit's foot
+- **Silence of the Lambs**: Bring a Sheep into an Ancient City and silence it
+- **Feeling Sheepish**: You'll get over it
+- **It's High Noon**: Snipe a Husk from 50 blocks away while riding a Horse
+- **Lead the Way!**: Craft a lead using string and a slimeball, then attach it to a mob
+- **Flashy Items**: Put an item up for display in a Glowing Item Frame
+- **Heavy Duty Caravan**: Tame a llama with a strength of 5
+- **Foxy Thievery**: Give a fox a Totem of Undying
+- **Cool Kids**: Craft and wear a leather jacket
+- **Delicious Fish**: Cook and eat a fish!
+- **Feeding the §mDucks§r Chickens**: Breed chickens by feeding them seeds
+- **Scuttler**: Get a scute from a baby turtle when it grows up
+- **Master Angler**: Collect a stack of all four types of fish
+- **Cow Tipper**: Harvest some leather
+- **What Does The Fox Say?**: Breed two red foxes with sweet berries
+- **Live and Let Dye**: Dye Sheep with all 16 colors of wool
+- **Pork Chop**: You know kung fu, how about pork chop?
+- **WHERE'S THE HONEY LEBOWSKI**: Drink 100 bottles of honey
+- **Beeloons!**: Attach a lead to a bee
+- **Bacon!**: Gotta kill this pig pig pig pig
+- **Just Keeps Going**: Eat Rabbit Stew, then avoid eating for the next 3 in-game days
+- **Axolittle**: Breed two Axolotls together using Tropical Fish
+- **Totally not an AFK fisher!**: Fish out all types of items
+- **Llama Llama Duck King**: Tame all llama variants
+- **Cowboy**: Tame a horse by jumping on it over and over again
+- **True Cow Tipper**: Collect a stack of raw beef and leather
+- **Swine Sailing**: Ride a saddled pig in a boat in a minecart
+- **Screaming Milk**: Milk a screaming Goat
+- **Shoe Shed**: Dye 16 pairs of leather boots each with one of the individual colors
+- **Axolotl of them**: Catch all variants of Axolotls inside a Bucket
+- **Master Farrier**: Tame all horse variants
+- **Save the Turtles!**: Collect a stack of turtle eggs
+- **Sheariously?**: Collect a stack of white wool
+- **Ram**: Obtain a Goat’s Horn by having one ram into a block
+- **Salmonella Poisoning**: Eat some raw salmon... and not get poisoned after all
+- **Animal Kingdom**: Bring one of every type of animal to one place (have them all within 32 blocks of you)
+- **Have a Shearful Day**: Use Shears to obtain wool from a sheep
+- **Mooshroom Kingdom**: Find mooshrooms on a mushroom island
+- **Cephalight**: Kill a Glow Squid
+- **Artificial Selection**: Breed a horse and a donkey to get a mule
+- **Wooly!**: Obtain wool from a sheep by killing it
+- **Pig Slaughterer**: Collect a stack of raw porkchops
+- **Goat Simulator**: Get killed by a Goat that rammed into you.
+- **They're breeding like rabbits!**: Breed two bunnies together
+- **Tropical Collection**: Collect all 22 of the common types of tropical fish
+- **Iceologer Should've Won**: Kill 100 Glow Squids
+- **Foal Play**: Breed a horse in an effort to get a better one
+- **What a piece of junk!**: Fish out a junk item
+- **Getting Into a Stew**: Make and eat some rabbit stew
+- **So Hungry I Could Eat a Horse!**: Feed a Horse every type of food that it can eat
+- **Are we there yet?**: Tame a donkey
+- **Chatterbox**: Tame a Parrot using seeds. WARNING: Do not use a cookie!
+- **NOT THE BEES!**: Get stung to death by bees
+- **Thanks a lotl**: Team up with an Axolotl in an Ocean Monument to help clear the curse of the Elders
+- **Hive Mind**: Craft a bee hive using planks and honeycombs then place it
+- **Follow the Leader**: Attach a lead to every mob that can be leashed
+- **Snow Fox 64**: Breed two snow foxes with sweet berries
+- **Axeolotl**: Kill an Axolotl with an axe
+- **Turtle Army**: Collect a stack of scutes
+- **Poacher**: Kill a turtle for their shells only to find they don't actually drop any when killed
+- **Fashion Statement**: Dye some leather pants with one color, then put them on
+- **Catching Nemo**: Catch a clownfish
+- **High Steaks**: The steaks are high for this advancement!
+
+## Monsters
+
+- **Ricochet Swoop**: Deflect a Phantom's swoop with your shield
+- **Night Runner**: Defeat all kinds of Overworld night mobs
+- **Spooky Skeleton**: Kill a skeleton
+- **Skeleton Smiter**: Collect a stack of bones
+- **Spider Smasher**: Collect a stack of string from spiders or cobwebs
+- **Camouflage**: Kill a mob while wearing the same type of mob head
+- **Controlled Detonation**: Persuade a Creeper to blow up using Flint and Steel
+- **Boned**: Grind up some bones into bonemeal
+- **Anti-Air**: Shoot down a phantom with a bow from 30 blocks away
+- **Mollusc Man**: Defeat a Drowned that is holding a nautilus shell
+- **Blast Shield**: Survive a creeper's blast with your shield
+- **Ooh, Baby!**: Kill a baby zombie
+- **Baby, baby, baby noo!!**: Kill one of each of a baby zombie, zombie villager, husk, drowned and zombie pigman
+- **Handsome Jack**: Defeat a mob wearing a Jack o' Lantern on Halloween
+- **A Watery Grave**: Defeat a drowned in the briny depths. 
+- **Impossible...**: Kill an Enderman with an arrow
+- **Gelatinous Cube**: Kill a slime
+- **Spooky Skulls**: Blow up a skeleton with a charged creeper to get a skeleton skull
+- **Tele-Morph**: Damage a mob by teleporting into it
+- **Termite Control**: Kill a silverfish
+- **Blind Stare**: Look at a Warden with a Spyglass
+- **Bone-to-party**: Reunite all skeleton variants and their three-headed overlord in one place
+- **Trampoline**: Bounce onto a slime block from at least 30 blocks high
+- **Miracle Drink**: Drink milk or honey to cure poison when on half a heart
+- **House of Freaks**: Summon five Wardens and have them all be within 16 blocks of the player
+- **Warden Frostbite**: Bring a Warden to the surface of a snowy plains biome and kill it
+- **Slime Squisher**: Collect a stack of slimeballs
+- **Dead Really Don’t Die**: Give a zombie a Totem... so that you have to kill it twice
+- **Creeper Killer**: Collect a stack of gunpowder
+- **The Ghastly Eyes**: Kill an invisible spider
+- **Taste of your own medicine**: Kill a witch with a splash potion
+- **Not Afraid of Heights**: Bring a Warden to world height. It can’t be afraid of heights if it can’t see
+- **Captain Etho**: Defeat a Drowned that is holding both a nautilus shell and a trident
+- **Poultry Boy**: Slay the elusive Chicken Jockey
+- **Dead Don't Die**: Kill a zombie
+- **Because I'm Aquaman!**: Obtain a trident from a Drowned
+- **Freezing**: Bring a husk to a tundra biome and then kill it
+- **Now that's a lot of damage**: Succumb to the Warden
+- **Creepy Heads**: Blow up a creeper with a charged creeper to get a creeper head
+- **Trick or Treat!**: Defeat a mob wearing a pumpkin
+- **Hell Hunter**: Defeat all kinds of Nether mobs
+- **Melting**: Bring a stray to a desert biome and then kill it
+- **Still Talking!**: Blow up a zombie with a charged creeper to get a zombie head
+- **Custom Boss Fight!**: Give a zombie full diamond armor and a diamond sword... then kill it
+- **Stealth is Optional**: Overcome a Warden in the deepest and darkest of caves
+- **Tridented Shield**: Block a trident thrown by a Drowned
+- **Poisonous Ew**: Kill a cave spider
+- **Iron Belly**: Stop starvation using rotten flesh
+- **Paleontologist**: Craft or mine a stack of bone blocks
+- **Ender Worm**: Prevent an endermite from maturing
+- **Spider-skeleton**: Does whatever a spider can
+- **Keep Your Distance**: Kill a Creeper with arrows
+- **Desert Nomad**: Kill a husk
+- **Witch!**: Kill a witch
+- **Zombie Slayer**: Collect a stack of rotten flesh
+- **Basketblock Championship**: Kill Endermen that are holding every block that they can hold
+- **Family Reunion**: Reunite all zombie variants (and their baby forms) in one place
+- **Void Ender**: Defeat all kinds of End mobs
+- **Plane Walker**: Kill endermen in all three dimensions
+- **Pupil Poppers**: Eat 1000 Spider Eyes
+- **Aww man!**: That was a nice life you had. Shame it had to end at this time time time
+- **The ender of ender**: Kill an enderman
+- **Iskallium Collector**: Collect enough slimeballs to craft a stack of slime blocks
+- **Phantom Slayer**: Collect a stack of phantom membranes
+- **We'll handle this**: Lure a Phantom into the Nether and then kill it
+- **The Phantom Menace**: Get attacked by phantoms
+- **Frosty**: Kill a stray
+- **Dungeon Crawler**: Defeat all kinds of mobs from special structures
+- **Ew Ew Ew!**: Kill a spider
+- **What a creep!**: Kill a creeper
+- **There has to be another way...**: Kill a zombie villager
+- **Monsters**: Battle against the monsters of this world
+- **The Undead Cavalry**: Ride a Skeleton Horse
+- **Enderman Destroyer**: Collect a stack of ender pearls
+
+## Potion
+
+- **Nocturnal**: Brew and drink a night vision potion
+- **Marine Marauder**: Swim in water while having the Water Breathing effect
+- **Super Strength**: Brew a Strength Potion for cheating on weightlifting
+- **Death by Magic**: Kill a mob with a splash potion
+- **A Weak Brew**: Brew up a potion of Weakness
+- **Performance-Enhancing Drugs**: Brew a Speed Potion for cheating on athletics
+- **Gas!**: Kill a mob using a lingering potion
+- **Medic!**: Brew a healing potion
+- **Mad Scientist**: Cure a zombie villager of every profession
+- **Tank**: Become nearly invincible to all damage using a Turtle Master Potion
+- **Hyper-Healing**: Brew and drink a regeneration potion
+- **Furious Ammunition**: Craft every type of tipped arrow
+- **A Furious Test Subject**: Get attacked by a mob with every potion effect
+- **Stealth Takedown**: Dispatch a Creeper at melee range while you are invisible
+- **The Invisible Player**: Brew and drink an invisibility potion
+- **A Much More Doable Challenge**: Get all the effects possible during your life (not all at the same time)
+- **Noxious Fumes**: Use dragon's breath to brew a lingering potion
+- **Hopping Mad**: Get jump boost from a beacon or a potion
+- **Stayin' Frosty**: Swim in lava while having the Fire Resistance effect
+- **True Feather Falling**: Brew and drink a slow falling potion
+- **Failed Concoctions**: Brew a mundane and thick potion
+- **Potions**: Brewing potions with helpful and hindering effects
+- **Poison Dart**: Craft tipped arrows of poison
+- **Gas Bomb**: Ignite a Creeper of each possible effect using Flint and Steel
+
+## Building
+
+- **Clay-Dough!**: Dig up some clay from a lake
+- **Colors of the Wind**: Dye a sign with each color of dye
+- **Stuck in the Mud**: Use a Water Bottle on some Dirt to turn it into Mud
+- **Festival of Lights**: Light up the area using a lantern
+- **Blast it!**: Upgrade your furnace to a blast furnace using iron and smooth stone for smelting ores quicker
+- **Stationary Storage**: Craft and place down a chest for storing your items
+- **Professor Birch**: Craft every item made out of birch wood
+- **Expensive!**: Light up the area with some sea lanterns
+- **It's a Sign!**: Craft and place a sign
+- **Smooth, dude!**: Smelt normal stone further into smooth stone
+- **Skyblock**: Place a Grass Block high in the sky
+- **Rock Collection**: Collect all the types of rocks
+- **Bubble, Bubble, Toil and Trouble!**: Fill a cauldron using a bucket
+- **Grass Type**: Obtain every type of grass block in your inventory
+- **Professor Oak**: Craft every item made out of oak wood
+- **Camping Out**: Craft and place a campfire using some logs, sticks and coal
+- **Ah, My Old Enemy...**: Craft every type of stairs
+- **Sharpening Station**: Craft a grindstone using a stone slab, planks and sticks for repairing tools
+- **Classic Pocket Edition Block**: Craft a stonecutter using stone and an iron ingot
+- **Help! I've been framed!**: Craft an item frame for displaying your items
+- **A Good Start**: Chop down enough trees to collect a full stack of one log type
+- **No Banner, Only Color!**: Craft all 16 banner colors
+- **Professor Dark Oak**: Craft every item made out of dark oak wood
+- **Stripper**: Strip the bark off every type of log
+- **The Acacia King**: Craft every item made out of acacia wood
+- **Armor Display**: Place all six sets of armor on six different armor stands
+- **Your Door Was Locked**: Craft a door to stop monsters from entering your house
+- **Agent Smithing Table**: Craft a smithing table
+- **Setting up the mood**: Place a candle and light it using Flint and Steel
+- **Stairs? NOOOOO!**: Craft some stairs
+- **Master Logger**: Cut down a full stack of logs of all types
+- **What a pane**: Craft some glass panes
+- **Slabs For Days**: Craft every type of slab
+- **Deepslate Conspiracy**: Craft all forms of Deepslate, Polished Deepslate, Deepslate Bricks and Deepslate Tiles
+- **Glowing!**: Light up the area with glowstone
+- **Delicious, Hot Schmoes!**: Place every type of cookable food on a campfire
+- **Built on Sand, Set in Stone**: Craft or collect a stack of all forms of Sandstone and Red Sandstone
+- **Concrete Evidence**: Create concrete from concrete powder by dropping it into water
+- **One Pickle, Two Pickle, Sea Pickle, Four**: Place four sea pickles in a group underwater
+- **The Jungler**: Craft every item made out of jungle wood
+- **Fruit of the Looms**: Obtain all the special banner patterns
+- **Art Gallery**: Place every type of painting
+- **Spruce Lee**: Craft every item made out of spruce wood
+- **Spawn Camping**: Travel close to 0,0 coordinates and place down a campfire
+- **It's a Trap!**: Craft and place down a trapdoor
+- **Mangrove Master**: Craft every item made out of mangrove wood
+- **Blackstonehenge**: Craft or collect all forms of Blackstone, Polished Blackstone and Polished Blackstone Bricks
+- **Ladder Climbers Inc.**: Climb the ladder!
+- **A Masterpiece!**: Put up a painting
+- **Pane in the Glass**: Craft a stack of all 16 colors of stained glass panes
+- **The Ritual Begins**: Get one stack of Black Candles
+- **Electric!**: Light up the area with some redstone lamps
+- **Classy Glassy**: Smelt sand in a furnace to get glass
+- **Fluorescent!**: Light up the area with some end rods
+- **Rock Polish**: Craft every type of polished block
+- **Barrel Rider**: Craft and place a barrel. Totally not for riding in
+- **Jailhouse Block**: Craft or find iron bars
+- **Greek Art Decor**: Craft all forms of quartz blocks
+- **Aaaaaand... OPEN!**: Craft and place an iron door
+- **I don't like sand**: It's coarse, and rough, and irritating, and it gets everywhere
+- **Lost Its Bark**: Strip a bark block of its bark
+- **En Garde**: Erect some fencing
+- **Hot Tub**: Sit in a cauldron filled with lava
+- **Halloween!**: Light up the area with jack o'lanterns!
+- **Barking Mad**: Craft a bark block
+- **Pot Planter**: Craft and place a flower pot
+- **Mannequin**: Craft an armor stand for displaying your armor
+- **Fake fortress**: Craft or collect all forms of nether brick and red nether brick
+- **Rainbow Dreams**: Craft every color of bed
+- **Raise the flag!**: Craft and place a banner
+- **Creepers and Withers**: Engrave sandstone with creeper and wither patterns
+- **Harry Potter**: Place every type of plant in a flower pot
+- **The Terracotta Army**: Craft all 16 colors of terracotta (stained clay)
+- **Bricks!**: Fire up that clay!
+- **The Glazed Terracotta Army**: Craft all 16 colors of glazed terracotta
+- **Fake monument**: Craft or collect all forms of prismarine blocks
+- **Cerulean!**: Light up the area with soul fire torches and soul fire lanterns!
+- **Fake stronghold**: Craft or collect all forms of normal, cracked, mossy and chiseled stone bricks
+- **Its original form**: Use your furnace to smelt cobblestone back into stone
+- **The Rainbow You Always Wanted**: Craft all 16 colors of concrete
+- **Translucence**: Craft all 16 colors of stained glass
+- **Shroom Lightyear**: Light up the area with Shroomlight!
+- **Cut In Half**: Craft some slabs
+- **Let There Be Light!**: Hold a stack of every light-emitting block and item
+- **Torched!**: Light up the area with some torches
+- **No Chain, No Gain**: Craft a chain using an iron ingot and iron nuggets
+- **Happy Birthday!**: Place a candle on a cake
+- **Elmer Mudd**: Craft or obtain all forms of Mud and Mud Brick
+- **Washing Machine**: Use a cauldron to clean leather armor, a banner and a shulker box
+- **Rainbow Sand**: Craft concrete powder using sand, gravel and dye
+- **Building**: Your only limit is your imagination... and resources
+- **Living Dummy**: Get killed from hitting an Armor Stand
+- **Change of Sheets**: Dye your bed a different color than white
+- **Yay! I got my wood!**: Collect every type of log
+- **Insomniac**: Go 30 days without sleep
+- **Writer's Block**: Craft a lectern using wooden slabs and a bookshelf then place it
+- **Crazy Walls**: Craft every type of wall
+- **The Walls**: Build some cobblestone walls
+- **Prepare to meet your Loom!**: Craft a loom with string and planks for creating your own banners
+- **Pathways**: Use a shovel to create dirt paths
