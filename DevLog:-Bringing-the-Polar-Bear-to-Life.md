@@ -1,4 +1,4 @@
-# DevLog: Bringing the Polar Bear to Life
+# DevLog: Bringing the Polar Bear to Life (WIP)
 
 *By Drakonkinst*
 
