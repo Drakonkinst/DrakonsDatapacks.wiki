@@ -1,23 +1,31 @@
-# DevLog: Bringing the Polar Bear to Life (WIP)
+# DevLog: Reimagining Polar Bears
 
 *By Drakonkinst*
 
-* One part detailed wiki, one part technical deep dive, one part design doc, one part postmortem
-* Explain why I made the choices I did
-	* Autonomous ecosystem
-* One of the most fun mobs and projects I've worked on to date.
-* Damage values were balanced around Iron Armor + Sword + Shield + Bow, to be challenging
-* This will assume you are somewhat familiar with the Polar Bear's new behaviors and does not explain everything in order, so read the original doc first!
+Hello there! Welcome to my madness.
+
+Here, I've written far, *far* too much about what has become one of the most fun datapacks I've worked on to date: **[Improved Polar Bears](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_polar_bear)**, which fully overhauls **Polar Bears**, a largely forgotten mob that was introduced in the **1.10 Frostburn Update** back in 2016.
+
+This DevLog is a technical deep dive, design doc, detailed wiki, and postmortem rolled into one. You may not understand everything, but you might pick up new details about the Polar Bear's new mechanics that I don't mention in the datapack's overview! This document will assume that you're somewhat familiar with Improved Polar Bear's features and does not explain everything in order, so [read the original doc first](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_polar_bear)!
+
+## Design Goals
+
+As a part of the **Improved Mobs** datapack series, this datapack aims to bring additional behavior and features to Polar Bears to create more interesting gameplay experiences. For Polar Bears, we set out to accomplish the following:
+
+* Make Polar Bears **more interesting** and closer to their **real-world counterparts** without incentivizing players to kill them.
+* Make Polar Bears **appropriately fearsome** as an apex predator and incentivize players to **keep their distance** instead of simply slaughtering them.
+* Give Polar Bears **autonomous behaviors** to create a sense of **immersion** outside of player interaction.
 
 ## Stat Boosts
 
-**Statline changes** are simple but the most **straightforward** step to reworking Polar Bears. When considering the stats of Polar Bears, we mainly considered two other mobs as precedent: **Hoglins** and **Ravagers**. While Polar Bears do not hunt in as large of a pack as Hoglins, indicating they should be **slightly stronger** individually, they should not be as powerful as the **Ravager**, which is a much **larger** creature that spawns as a mini-boss.
+**Statline changes** are simple but the most **straightforward** step to reworking Polar Bears. When considering the stats of Polar Bears, we mainly considered two other mobs as precedent: **Hoglins** and **Ravagers**. While Polar Bears do not hunt in as large of a pack as Hoglins, indicating they should be **slightly stronger** individually, they should not be as powerful as the **Ravager**, which is a much **larger** creature that spawns as a mini-boss during Raids.
 
 This led to the following chances, with the (original vanilla values) in parentheses.
 * **Health** (30): Hoglins have 40 health and Ravagers have 100, so we decided on **80 health** to mix between the two and make Polar Bears more **threatening**.
 * **Damage** (4/6/9): Hoglins deal 5/8/12 damage and Ravagers deal 7/12/18 damage based on **game difficulty**. We decided to bring this in line with Ravagers, to **7/12/18 damage** (nearly doubled from vanilla values).
 * **Knockback Resistance** (0): Hoglins have 60% knockback resistance and Ravagers have 75% knockback resistance, which aid both in not being able to be pushed around (which in turn makes them more **terrifying**). Therefore, we decided to also bring this in line with Ravagers, to **75%** knockback resistance.
 * **Follow Range** (16): The default follow range for all mobs except for Zombies is 16 blocks, where Zombies have 40 blocks. Since Polar Bears are **masterful hunters** but we **don't want them to chase players too far**, we decided to increase this to **20 blocks** to give a little extra room to track.
+* **Movement Speed** (0.25): Polar Bears are a bit too slow, so we brought them up to **0.3** to bring them in line with Hoglins. Fortunately, this **also affects swimming speed**, making them slightly faster in the water!
 
 ### Shield-Breaking
 
@@ -91,7 +99,7 @@ This list does not include:
 
 This list includes **Salmon**, **Cod**, **Tropical Fish**, **Squids**, **Glow Squids**, which comprise some of the most common sea creatures. Only **Salmon** and **Squids** naturally spawn in the same biomes as the Polar Bear, but the other mobs are similar enough that Polar Bears will treat them the same way.
 
-Polar Bears can aggro against mobs from this list from **20 blocks away**, which will often lead them to faraway chases and create **migratory behaviors** as they move between food sources. 
+Polar Bears can aggro against mobs from this list from **20 blocks away**, which will often lead them to faraway chases and create **migratory behaviors** while hunting as they move between food sources. 
 
 This list does not include:
 * **Turtles, Dolphins, Tadpoles**: While sea creatures, Polar Bears do not prefer to hunt them as much as other creatures on this list and will not go out of their way to kill them.
@@ -282,21 +290,31 @@ Breeding was surprisingly straightforward from there: using a scoreboard `dc_pol
 
 The final component to consider is rewarding the player with **experience (XP)** for breeding Polar Bears. This occurs for most mobs, though notably not Villagers. We decided to include it as a possible incentive for players to encourage wildlife to prosper; however, farming Polar Bears is likely a far more dangerous profession than most animals, which makes them less ideal for animal farms. **Vanilla breeding grants 1-7 XP** in most cases; to skip needing to randomize this, we just made Polar Bears **grant 7 XP every time** due to the relative difficulty of breeding Polar Bears safely compared to other mobs. In addition, this XP Orb only spawns if the **player is within 32 blocks**, which we use as our metric to determine if the player aided in the process.
 
-## Bugs, Challenges, and Other Notes
+## Drops
 
-### Babies
+### Polar Bear Meat
 
-* Are not given these reworks and have vanilla stats
-* New stats and behavior only apply to adult Polar Bears
+Instead of dropping Fish, which we find an odd choice since it seems to represent the contents of their stomach, we made Polar Bears drop **Raw Polar Bear Meat**: a variant of **Beef** (as the closest meat source available in vanilla) that is **safe to eat when cooked**, but **very poisonous** if eaten raw. This matches real-world Polar Bear meat, which is eaten by some cultures but is known to be very dangerous to eat raw. They drop **2-4 Raw Polar Bear Meat** when killed unless they are on fire, in which case they drop **2-4 Steak**. We decided not to rename the latter since it is functionally equivalent to Steak from Cows. In addition, names do not persist when cooking the item in the furnace, so Polar Bears killed while on fire would drop different items than if killed without fire then cooked, which seems like an unnecessary discrepancy.
+
+For the poisoning effect, we took inspiration from the **Pufferfish** and granted it the same negative effects. The custom food is detected through a custom NBT tag, which is applied only to the raw item.
+
+The frequency of **2-4** drops was chosen based on Hoglins, which drop the same amount of Porkchops. This meat provides a better emergency food if, somehow, the player's only option for food is to slay a Polar Bear. However, we stayed away from "trophy" loot like fur or Polar Bear heads, as incentivizing players to kill Polar Bears for these items is unethical.
+
+### XP
+
+Polar Bears drop 1-3 XP when killed in vanilla. Since Polar Bears are much tougher to kill now, we increased the XP reward to 13-15 XP instead. This is **not meant to incentivize** players to kill Polar Bears, as there are much easier ways of gaining the same amount of XP, but more to offer a better consolation prize if they ever manage to take one down.
+
+### Additional Notes
+
+### Polar Bear Cubs
+
+Polar Bear Cubs are **not** given the new stats nor behaviors **until they grow up**, which means they retain vanilla stats and behavior. Notably, the vanilla behavior of **Polar Bears becoming hostile if you approach Cubs near them** can still be triggered: with the new **follow distance of 20**, this can occur more easily and can result in Polar Bears becoming aggressive at **20** blocks instead of **8**. We decided that this "bug" is a "feature", and consider this to represent Polar Bears being **extra protective** of their Cubs.
 
 ### Tracking Distance
 
-* Since we manually set AngryAt
-* Tracking distance does not respect sneaking/invisibility like most mobs: If you're within range, it can target you (though it does take some line of sight into account, it will need to path over these)
-* Additional checks might be able to take care of this
-* Chalking this down to a polar bear's great sense of smell - it doesn't matter if it can see you or not if it can smell you.
+Since we manually set `AngryAt` based on distance, mob detection does not respect **sneaking** or **invisibility** like most mobs where these factors reduce the mob's detection range. If you are within range, it will become aggressive regardless of whether you are sneaking, invisible, or even **out of line of sight**. Additional checks might be able to handle this, but we decided this works as a feature due to the Polar Bear's **excellent sense of smell**, which does not rely on what they can see.
 
-### Roadblock: Taking Damage
+### Damage Exploit
 
 We encountered a major roadblock in Polar Bear AI: Upon being hit, the Polar Bear would freeze and lose both their **target** and **`AngryAt`** NBT. This temporarily stops the Polar Bear's aggression entirely, making it easy to **stunlock** the Polar Bear with successive hits. Since it does not immediately regain aggression, the Polar Bear is defenseless and dies easily, which loses much of the tension surrounding Polar Bear encounters.
 
@@ -306,3 +324,7 @@ Multiple attempts to quickly regain aggression were attempted, but none were suc
 
 Since Lunge cooldowns are not highly enforced to begin with, this does not feel out of place and players are not likely to be surprised by (or even notice) the increased frequency of Lunges. With this addition, it is slightly more difficult (though still **very possible**) to exploit this weakness in the AI. This is disappointing, but we do not think more could be done with the datapack features available.
 
+### Other Bugs
+
+* After Lunging, there is a chance for Polar Bears to **swim full speed** off into the distance, not stopping until they hit land. This odd behavior is likely due to **pathfinding** that does not like being in the water. There's not much we can do about this behavior, so we'll call it **long distance migration**.
+* Polar Bears can hit fish and other creatures between 1 layer of ice (without needing to break through it). This is part of its basic attack behavior, so there's not much we can do here.
