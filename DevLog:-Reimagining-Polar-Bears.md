@@ -314,6 +314,10 @@ Polar Bear Cubs are **not** given the new stats nor behaviors **until they grow 
 
 Since we manually set `AngryAt` based on distance, mob detection does not respect **sneaking** or **invisibility** like most mobs where these factors reduce the mob's detection range. If you are within range, it will become aggressive regardless of whether you are sneaking, invisible, or even **out of line of sight**. Additional checks might be able to handle this, but we decided this works as a feature due to the Polar Bear's **excellent sense of smell**, which does not rely on what they can see.
 
+### Leashes
+
+Polar Bear aggression can be suppressed when on a Lead, so we decided to allow Polar Bears to break out of Leads. Multiple approaches were considered for this, but the current version un-leashes the mob every second so Polar Bears cannot be leashed for any extended period of time, since it does not make sense for a leash to work on a Polar Bear.
+
 ### Damage Exploit
 
 We encountered a major roadblock in Polar Bear AI: Upon being hit, the Polar Bear would freeze and lose both their **target** and **`AngryAt`** NBT. This temporarily stops the Polar Bear's aggression entirely, making it easy to **stunlock** the Polar Bear with successive hits. Since it does not immediately regain aggression, the Polar Bear is defenseless and dies easily, which loses much of the tension surrounding Polar Bear encounters.
