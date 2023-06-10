@@ -8,6 +8,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Supersonic**: Fly 100km with elytra
 - **Pig Training**: Ride 100m on a pig
 - **I Like Trains**: Ride 10km in a minecart
+- **Food, Glorious Food!**: Eat 5000 food items
 - **Olympic Athlete**: Swim 10km
 - **Cupid**: Breed 500 animals
 - **Horse Training**: Ride 1km on a horse
@@ -25,6 +26,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Boing, Boing**: Jump 10,000 times
 - **Novice Enchanter**: Enchant 10 items
 - **Level Up**: Reach 30 experience levels
+- **Om Nom Nom**: Eat 200 food items
 - **Elderly Enchanter**: Enchant 250 items
 - **Scourge of the West**: Ride 50km on a horse
 - **Overlevelling**: Reach 100 experience levels
@@ -32,18 +34,22 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Global Railway Network**: Ride 50km in a minecart
 - **I enjoy long walks & playing MC**: Walk 250km
 - **Frequent Flyer**: Fly 1000km with elytra
+- **I <3 Chests**: Open 500 loot chests
 - **Laps in the pool**: Swim 1km
 - **Sailor of the Seven Seas**: Sail 50km in a boat
+- **Loot ‘Em!**: Open 10 loot chests
 - **Who Needs Boats?**: Ride 1km on a Strider
 - **The First Night**: Survive the first night in your brand new world
 - **Two By Two**: Breed 2500 animals
 - **Who needs cars?**: Walk 50km
 - **Mob Hunter**: Defeat 250 mobs
 - **This Ride Is Lit, Yo!**: Ride 10km on a Strider
+- **Giga XP Grinder**: Reach 1000 experience levels
 - **Natural Sprinter**: Sprint 10km
 - **65**: Walk 1000km. The statistics tab shall no longer be the grindy super challenges tab
 - **The Parrots and the Bats**: Breed 100 animals
 - **Jumping Jacks**: Jump 100,000 times
+- **More For Me**: Open 100 loot chests
 - **The Haggler**: Trade with villagers 100 times
 - **Out for a stroll**: Walk 10km
 - **Black Belt Ninja**: Sneak 1km
@@ -54,6 +60,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Passing the Time**: Play for 100 days
 - **Statistics**: If your numbers go up, you're having more fun
 - **Olympic Gold Medallist**: Swim 50km
+- **Yum Yum Yummo**: Eat 1000 food items
 - **Lightning McPig**: Ride 10km on a pig
 - **Take to the Skies**: Fly 10km with elytra
 - **Snout 500**: Ride 1km on a pig
@@ -232,6 +239,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Kung Fu Panda!**: Get beaten up by an angry panda
 - **Captain America**: Get completely frozen inside two blocks of Powder Snow for a loooong time.
 - **Smooth Operator**: Slip and slide on some ice
+- **Pretty in Pink**: Find a Cherry Grove
 - **One with the forest**: Discover every forest biome
 - **Voyage**: A hundred kilometres!
 - **Sleep with the Fishes**: Spend a day underwater
@@ -266,6 +274,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Potion Master**: Kill every mob in the game with splash potions
 - **Stack All the Items!**: Obtain a stack of all the items!
 - **Stack All the Blocks!**: Obtain a stack of all the blocks!
+- **Poglin!**: Obtain a stack of Piglin Heads
 - **I am Loot!**: Open up every type of loot chest
 - **Nuclear Fusion**: Strike every mob that can transform with lightning at once
 - **Highway to Hell**: Send every mob to the Nether... and kill them all there
@@ -287,6 +296,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 ## Redstone
 
 - **Mobile Explosion**: Put TNT in a minecart
+- **Monstrous Sacrifices**: Kill every hostile monster near a Sculk Catalyst
 - **Noteworthy**: Play every possible instrument on a Note Block
 - **Powerful Light**: Craft and place a redstone torch
 - **Pressure Detector**: Use a pressure plate to craft a detector rail
@@ -304,8 +314,11 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Target Acquired**: Put up a Target for archery practise
 - **Sticky Parts**: Craft a sticky piston so you can pull things
 - **Observer Buddy**: Craft an observer
+- **Monstrous Music**: Play Note Blocks with each type of mob head above it
 - **Space Hopper**: Craft a hopper for item transportation
 - **Target Practise**: Hit a Target with all types of projectiles
+- **The Incredible Sculk**: Collect a stack of all sculk-related blocks
+- **Vibe Check**: Use Silk Touch to pick up a Sculk Sensor or find one among Ancient City treasure
 - **Bling Plate**: Dine in style! (No, not really)
 - **Metal Plate**: Dinner time!
 - **Electric Rails**: Making furnace minecarts completely useless
@@ -314,18 +327,23 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **All Aboard!**: Craft and board a Minecart for railway journeys
 - **Troll Chest**: Trigger a trapped chest. Good for trolling your friends!
 - **Master Engineer**: Craft a stack of all types of redstone component
+- **Sculker Box**: Hold a Shulker Box that is completely filled with Sculk
 - **Comparing Comparator**: Craft a redstone comparator
+- **The Block of Eternal Screaming**: Use Silk Touch to pick up a Sculk Shrieker
 - **Repeating Repeater**: Craft a redstone repeater for delaying signals
 - **Take Notes**: Tune a Note Block through every possible note
 - **Railwayman**: Craft a stack of all the different types of rails
 - **Tripping Over**: Place a line of string between two tripwire hooks, and trigger it
+- **Cataclyst**: Kill a Wither near a Sculk Catalyst to unleash a large explosion of sculk
 - **Quirky Quartz**: Mine Nether Quartz from the Nether
+- **Calibration Sensation**: Craft a Calibrated Sculk Sensor using Amethyst Shards
 - **Under Pressure**: Step on a pressure plate
 - **Redstone**: Cracking contraptions
 - **Moving Storage**: Put a chest in a minecart
 
 ## Adventure
 
+- **Genesis of the End**: Find the Eye Smithing Template in a Stronghold
 - **Mapmaker**: Craft or trade an empty map
 - **I just want to make toast!**: Name a bunny 'Toast'
 - **Traveller**: Travel to every type of village and trade with a villager in each
@@ -334,10 +352,12 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Witchcraft**: Find a witch hut in a swamp
 - **MURDERER!**: Kill a villager
 - **Filthy Rich**: Make 64 emeralds
+- **The Sound of Silence**: Find the Silence Smithing Template in an Ancient City
 - **Nerds Never Die**: Name a Piglin Brute 'Technoblade'
 - **I am Ravager, hear me ROAR!**: Have a Ravager slam into your shield
 - **It's So Beast-Like!**: Slay a Ravager in a raid
 - **Filthy Stinkin' Rich**: Make 64 emerald blocks
+- **Chromatic Armory**: Trim pieces of armor with all types of materials
 - **Guardian Destroyer**: Collect a stack of prismarine shards and crystals
 - **Heeere's Johnny!**: Kill a Vindicator in a Woodland Mansion
 - **Ghostbuster!**: Bust a Vex summoned by an Evoker
@@ -345,12 +365,15 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Raidin' Master**: Discover every structure type
 - **Lilypad Hatter**: Breed and trade with a swamp villager
 - **Workaholic**: Craft a stack of all the villager job site blocks
+- **Vexingly Hard to Find**: Find the Vex Smithing Template in a Woodland Mansion
 - **The Shielding**: A shield does no better than a locked door
 - **Budget Vex**: Give an Allay an Iron Sword
 - **Mapmaker's Table**: Craft a cartography table with paper and planks
+- **Mold Maker**: Use seven diamonds to duplicate a Smithing Template
 - **Map Room**: Place a map in an item frame
 - **Evelyn Evergreen**: Have an Allay deliver Spruce Saplings to you while chopping down trees
 - **The one and true Johnny**: Defeat Johnny
+- **Jurassic Sniff**: Breed two Sniffers together using Torchflower Seeds
 - **Oh, look, it dings!**: Ring a bell in a village
 - **Hey! You two should kiss!**: Use a Spyglass to look at two Villagers sitting in a Boat from at least 50 blocks away
 - **Undying Fandom**: Receive every type of gift from Villagers as a Hero of the Village
@@ -362,9 +385,12 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Wololo!**: Defeat an Evoker in a Woodland Mansion
 - **Florist**: Trade for a flower from the Wandering Trader
 - **Superhero of the Village**: Defeat enough raid captains to obtain a stack of Ominous Banners
+- **Pottery Exhibition**: Find one of each type of Pottery Sherd throughout your archaeology expeditions
 - **Shady Deals**: Trade with a Wandering Trader while he is invisible
 - **Buy Low, Sell High**: Trade with a villager while under the Hero of the Village effect
 - **Riot Shield**: Deflect a Pillager's crossbow bolt
+- **Stacked Smither**: Obtain a stack of every Smithing Template
+- **Happy Trails!**: Discover the Trail Ruins
 - **Town Planner**: Craft and place every type of villager workstation
 - **Rekt!**: Get killed by a natural iron golem defending its village
 - **Now You’re Thinking With Portals**: Find a broken Nether Portal in the Overworld
@@ -377,10 +403,12 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Music To My Ears**: Play a music disc in a jukebox
 - **Justice**: Kill each type of Illager with a single crossbow arrow
 - **Dry Spell**: Dry a sponge in a furnace
+- **Truffle Worm**: Have a Sniffer dig up seeds
 - **Awards Ceremony**: Have an Allay present to you a trophy awarded from completing one of the advancements
 - **Grave Robber**: Enter a pyramid in a desert
 - **Deal's Off!**: Get spat at by one of the Trader Llamas
 - **Slenderman**: Defeat this terrifying monster
+- **Coordinated Flair**: Wear a suit of armor with all four pieces trimmed with the same material
 - **Beethoven**: Craft a jukebox with planks and a diamond
 - **I'm not lost anymore!**: Right-click a banner with a map
 - **Rebuilding the Oceans**: Trade for a coral block from the Wandering Trader
@@ -393,6 +421,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Laser Sharks!**: Defeat a Guardian
 - **Professional**: Trade with a villager at master level
 - **Feeling Ill**: Defeat every type of Illager as part of a raid
+- **Good-Lookin’ Treasure**: Find a Smithing Template
 - **Rare Candy Shop**: Trade for a Bottle o’ Enchanting from a Cleric
 - **Crazy Cat Lady**: Tame a stray cat in a village
 - **Sponge Miner**: Collect a stack of sponges from ocean monuments
@@ -401,14 +430,17 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Disc Jockey**: Listen to all the music discs
 - **Picador**: Hit a Ravager with a thrown trident
 - **Knowledge is Power**: Trade for an Enchanted Book
+- **A Chiptune Relic**: Excavate an ancient record from within the Trail Ruins
 - **House of Psychos**: Find a Woodland Mansion
 - **War is Coming**: Defeat enough Illager Patrol leaders to attain the highest level of Bad Omen
+- **Brushed Away**: Craft a Brush using a feather, copper and a stick
 - **What's Up, Doc?**: Turn a mob upside-down
 - **Out of Posts**: Enter a Pillager Outpost
 - **Sound the Alarm!**: Ring the bell with a hostile enemy in the village
 - **Spear Fishing**: Kill a Guardian with arrows
 - **Monumental**: Find an Ocean Monument
 - **Redemption Arc**: Befriend a Pillager that doesn’t have a crossbow
+- **Raiders of the Lost Trim**: Carefully excavate a Smithing Template from the Trail Ruins
 - **Secret of the Igloo**: Find an igloo in a snowy tundra
 - **Nyan Sheep**: Nyan Nyan Nyan Nyan...
 
@@ -418,7 +450,6 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Even MOAR Tools**: Craft a full diamond tools set
 - **Smokin' Hot**: Upgrade your furnace to a smoker using some logs
 - **Iron Man**: Wear a full suit of iron armor
-- **Monstrous Sacrifices**: Kill every hostile monster near a Sculk Catalyst
 - **The way to spawn**: Craft a compass in case you forgot where spawn is
 - **Hot Topic**: Construct a furnace out of eight stone blocks
 - **Dungeons and Spawners**: Open a chest in a dungeon deep underground
@@ -462,12 +493,10 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Copper Miner**: Mine a stack of Raw Copper
 - **Bottom to Top**: Place every cave block at the very top of the world
 - **Leaflet Drop**: Fall through a Big Dripleaf
-- **The Incredible Sculk**: Collect a stack of all sculk-related blocks
 - **Meet The Flintstones**: Dig up some flint from a patch of gravel
 - **Particle Fan**: Obtain a Spore Blossom
 - **Spelunker**: Discover every cave biome
 - **9 to 5**: Collect enough Disc Fragments to craft another producer of mysterious sounds
-- **Vibe Check**: Use Silk Touch to pick up a Sculk Sensor or find one among Ancient City treasure
 - **What's the time, Mr Wolf?**: Time to clean your clocks! (Or, craft them!)
 - **Blind as a Bat**: Kill a Bat while under the blindness or darkness effect
 - **Stabcraft**: Do you like my sword sword
@@ -479,12 +508,10 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Amethyst Miner**: Mine a stack of Amethyst Blocks, Amethyst Clusters, and every size of Amethyst Bud
 - **Where are all your clothes?**: Break every type of armor piece in the game
 - **Bulldozer**: Destroy a total of 10,000 blocks of stone
-- **Sculker Box**: Hold a Shulker Box that is completely filled with Sculk
 - **Renewable Energy**: Smelt wood trunks using charcoal to make more charcoal
 - **The Statue of Liberty**: Obtain a fully oxidized Block of Copper
 - **Mr. Bean**: Mine and craft a stack of Raw Iron, Copper and Gold Blocks
 - **Redstone Miner**: Mine enough redstone to craft a stack of redstone blocks
-- **The Block of Eternal Screaming**: Use Silk Touch to pick up a Sculk Shrieker
 - **Coppers and Robbers**: Smelt a Copper Ingot
 - **Eeuuwww!**: Get stuck in a cobweb
 - **Lapis Lazuli Miner**: Mine enough lapis lazuli to craft a stack of lapis lazuli blocks
@@ -497,7 +524,6 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Steals on Wheels**: Loot a minecart chest from an Abandoned Mineshaft
 - **Gold Mine!**: Find a mineshaft on the surface of a mesa biome
 - **Gold Miner**: Mine a stack of Raw Gold
-- **Cataclyst**: Kill a Wither near a Sculk Catalyst to unleash a large explosion of sculk
 - **Iggy**: Obtain an Azalea
 - **Aww it broke!**: Break your first tool
 - **Diamond Clad**: A full suit of diamond armor saves even more lives
@@ -505,7 +531,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Not Chicken McNuggets?**: Craft or find iron nuggets
 - **MOAR Tools**: Craft a stone pickaxe, axe, shovel and hoe
 - **Fallen Kingdom**: Find and enter an Ancient City deep underground
-- **Mining**: Dig underground, gather resources
+- **Mining**: Dig deep down, mine up ore
 - **Gold Rush**: Strike gold and smelt it into a gold ingot
 - **Heart of Darkness**: Submerge yourself in complete darkness
 - **Budget Channeling**: Craft a Lightning Rod using Copper Ingots
@@ -555,6 +581,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 
 - **Gilded Miner**: Mine a stack of Gilded Blackstone from Bastion Remnants
 - **Ancient Restoration**: Rebuild and reactivate a Ruined Portal
+- **Piglin Peril**: Obtain a Piglin Head by blowing up a Piglin with a Charged Creeper
 - **The Descent**: Dig down into the deepest depths of the Nether
 - **Welcome to Warp Zone!**: Craft every item made out of warped wood
 - **Bring Down The Beast**: Bring down a ghast with a sword
@@ -627,6 +654,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Get a Lode Of This!**: Craft a Lodestone using Chiseled Stone Bricks and a Netherite Ingot
 - **I am Root**: Pick up some crimson or warped roots
 - **When Hoglins Breed**: Breed a baby Hoglin using Crimson Fungi
+- **Time to Upgrade!**: Find a Netherite Upgrade Smithing Template in a Bastion Remnant
 - **The Tribal Snouts**: Kill a zombie pigman
 - **Zork Chop**: Bring a Hoglin into the Overworld to zombify it, then kill it for zorkchops
 - **Hell Botanist**: Gather a stack of every Nether plant
@@ -727,6 +755,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Which came first?**: The chicken... or the egg??
 - **Honey, I'm Home!**: Craft a stack of honeycomb blocks for building a home out of
 - **Bunny Lover**: Breed a baby bunny of every variant
+- **Hump Day**: Breed two Camels using cactus
 - **So I got that going for me**: Breed two llamas with hay
 - **Rabbit Season**: Killing bunnies is cruel. Period.
 - **Grinding Nemo**: Skewer a tropical fish
@@ -755,10 +784,12 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Delicious Fish**: Cook and eat a fish!
 - **Feeding the §mDucks§r Chickens**: Breed chickens by feeding them seeds
 - **Scuttler**: Get a scute from a baby turtle when it grows up
+- **Desert Rider**: Find a Camel in a desert village and ride it
 - **Master Angler**: Collect a stack of all four types of fish
 - **Cow Tipper**: Harvest some leather
 - **What Does The Fox Say?**: Breed two red foxes with sweet berries
 - **Live and Let Dye**: Dye Sheep with all 16 colors of wool
+- **The High Road**: Kill a hostile monster with a melee attack while riding a Camel
 - **Pork Chop**: You know kung fu, how about pork chop?
 - **WHERE'S THE HONEY LEBOWSKI**: Drink 100 bottles of honey
 - **Beeloons!**: Attach a lead to a bee
@@ -817,6 +848,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Camouflage**: Kill a mob while wearing the same type of mob head
 - **Controlled Detonation**: Persuade a Creeper to blow up using Flint and Steel
 - **Boned**: Grind up some bones into bonemeal
+- **Maximum Resistance**: Take a hit from the Warden with the maximum possible protection
 - **Anti-Air**: Shoot down a phantom with a bow from 30 blocks away
 - **Mollusc Man**: Defeat a Drowned that is holding a nautilus shell
 - **Blast Shield**: Survive a creeper's blast with your shield
@@ -880,7 +912,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Ew Ew Ew!**: Kill a spider
 - **What a creep!**: Kill a creeper
 - **There has to be another way...**: Kill a zombie villager
-- **Monsters**: Battle against the monsters of this world
+- **Monsters**: Battle against the monsters of darkness
 - **The Undead Cavalry**: Ride a Skeleton Horse
 - **Enderman Destroyer**: Collect a stack of ender pearls
 
@@ -920,6 +952,7 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Blast it!**: Upgrade your furnace to a blast furnace using iron and smooth stone for smelting ores quicker
 - **Stationary Storage**: Craft and place down a chest for storing your items
 - **Professor Birch**: Craft every item made out of birch wood
+- **Help! I've been framed!**: Craft an item frame for displaying your items
 - **Expensive!**: Light up the area with some sea lanterns
 - **It's a Sign!**: Craft and place a sign
 - **Smooth, dude!**: Smelt normal stone further into smooth stone
@@ -929,21 +962,23 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **Grass Type**: Obtain every type of grass block in your inventory
 - **Professor Oak**: Craft every item made out of oak wood
 - **Camping Out**: Craft and place a campfire using some logs, sticks and coal
+- **Bamboozled**: Craft every item made out of bamboo wood
 - **Ah, My Old Enemy...**: Craft every type of stairs
 - **Sharpening Station**: Craft a grindstone using a stone slab, planks and sticks for repairing tools
 - **Classic Pocket Edition Block**: Craft a stonecutter using stone and an iron ingot
-- **Help! I've been framed!**: Craft an item frame for displaying your items
 - **A Good Start**: Chop down enough trees to collect a full stack of one log type
 - **No Banner, Only Color!**: Craft all 16 banner colors
+- **Sign Off**: Use honeycomb to wax a sign, setting its ink for eternity
 - **Professor Dark Oak**: Craft every item made out of dark oak wood
-- **Stripper**: Strip the bark off every type of log
+- **Stripper**: Strip the bark off every type of log, stem, and bamboo block
 - **The Acacia King**: Craft every item made out of acacia wood
 - **Armor Display**: Place all six sets of armor on six different armor stands
 - **Your Door Was Locked**: Craft a door to stop monsters from entering your house
+- **Hanging Around**: Put up a Hanging Sign
 - **Agent Smithing Table**: Craft a smithing table
 - **Setting up the mood**: Place a candle and light it using Flint and Steel
 - **Stairs? NOOOOO!**: Craft some stairs
-- **Master Logger**: Cut down a full stack of logs of all types
+- **Master Logger**: Cut down a full stack of logs and stems of all types
 - **What a pane**: Craft some glass panes
 - **Slabs For Days**: Craft every type of slab
 - **Deepslate Conspiracy**: Craft all forms of Deepslate, Polished Deepslate, Deepslate Bricks and Deepslate Tiles
@@ -1001,15 +1036,17 @@ This advancement list is taken directly from the BlazeandCave Advancements datap
 - **No Chain, No Gain**: Craft a chain using an iron ingot and iron nuggets
 - **Happy Birthday!**: Place a candle on a cake
 - **Elmer Mudd**: Craft or obtain all forms of Mud and Mud Brick
+- **Shelf Expression**: Fill a Chiseled Bookshelf with books
 - **Washing Machine**: Use a cauldron to clean leather armor, a banner and a shulker box
 - **Rainbow Sand**: Craft concrete powder using sand, gravel and dye
 - **Building**: Your only limit is your imagination... and resources
 - **Living Dummy**: Get killed from hitting an Armor Stand
 - **Change of Sheets**: Dye your bed a different color than white
-- **Yay! I got my wood!**: Collect every type of log
+- **Yay! I got my wood!**: Collect every type of log and stem
 - **Insomniac**: Go 30 days without sleep
 - **Writer's Block**: Craft a lectern using wooden slabs and a bookshelf then place it
 - **Crazy Walls**: Craft every type of wall
 - **The Walls**: Build some cobblestone walls
 - **Prepare to meet your Loom!**: Craft a loom with string and planks for creating your own banners
 - **Pathways**: Use a shovel to create dirt paths
+- **Cherry Bomb**: Craft every item made out of cherry wood
