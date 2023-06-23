@@ -2,7 +2,7 @@
 
 *By Drakonkinst*
 
-Hello there! Welcome to my madness.
+Hello there!
 
 Here, I've written far, *far* too much about what has become one of the most fun datapacks I've worked on to date: **[Improved Polar Bears](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_polar_bear)**, which fully overhauls **Polar Bears**, a largely forgotten mob that was introduced in the **1.10 Frostburn Update** back in 2016.
 
