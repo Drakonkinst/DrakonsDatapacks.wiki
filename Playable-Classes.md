@@ -5,6 +5,7 @@
 * [Enderman](#enderman)
 * [Witch](#witch)
 * [Vampire](#vampire)
+* [Werewolf](#werewolf)
 * [Symbiote](#symbiote)
 * [Midas](#midas)
 
@@ -23,6 +24,10 @@ A powerful spellcaster and master of the arcane, the **Witch** can brew potions 
 ## [Vampire](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_vampire)
 
 A lethal prowler of the night, the **Vampire** relies on a constant supply of **Blood** to survive. They gain more powers the more Blood they have, and can also summon a **swarm of vampire bats**, even **transforming into a bat** themselves! However, they are harmed by daylight and wooden tools!
+
+## [Werewolf](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_werewolf)
+
+The Werewolf can shapeshift between human and wolf at will. As a Wolf, they have enhanced abilities but cannot use armor or items. Racking up kills fuels the Werewolf's **rage** meter, making them more powerful but risking **losing control**. At night, their hunter instincts allow them to locate their next prey with piercing **howls**, and they can **empower** their wolfpack in combat.
 
 ## [Symbiote](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_symbiote)
 
