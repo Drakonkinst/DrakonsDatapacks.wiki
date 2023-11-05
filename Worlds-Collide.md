@@ -21,7 +21,7 @@
 
 These items may instead be given out as event rewards or distributed at my own discretion, which naturally limits how useful they are instead of allowing players to collect as many as they want.
 
-### Enchanting System
+### Enchanting System Overhaul
 
 This server overhauls the Vanilla enchanting system to address gameplay balancing issues. Mending is made much **harder to obtain**, with **new avenues** to maintaining gear introduced as viable long-term strategies. New features allow XP to be **saved and used efficiently**. In general, enchanting and maintaining powerful items costs **less experience overall compared to Vanilla**. Cheaper XP costs mean that automated XP farms (which are banned) are not necessary for progression.
 
@@ -44,6 +44,14 @@ A major problem with Vanilla Minecraft's enchanting system is that every time an
 
 On Worlds Collide, **experience costs when using anvils do not increase**, no matter how many times you've enchanted or repaired your gear! This makes it much cheaper to craft your perfect gear (provided you have the Enchanted Books), without needing to deal with special strategies to minimize experience cost. Even better, **you can now repair items infinitely on an anvil** using its corresponding resource (Iron Ingots for Iron gear, Diamonds for Diamond gear, etc.) and a small amount of experience! This is more engaging than simply applying Mending since additional resources are still required to keep your gear in good shape, even after you've made them.
 
+
+#### Related Features
+
+Though not a core part of the Enchanting System Overhaul, these features add quality of life improvements:
+
+* Anvils can be repaired by surrounding them with Iron Ingots on a Crafting Table
+* Lapis Lazuli can be stored inside an Enchanting Table, unique per-player.
+
 ## Other Features
 
 ### General
@@ -57,45 +65,52 @@ On Worlds Collide, **experience costs when using anvils do not increase**, no ma
 ### Creatures
 
 * Phantoms are disabled. Sleep is for the weak
-* **[Shiny Toes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_shiny_toe)**: A fearsome mini-boss known as the **Shiny Toe** roams among the undead horde.
+* When Zombified Piglins become aggressive, they get angry at *everything*—not just their attacker!
+* **[Improved Polar Bears](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_polar_bear)**: Polar Bears have been massively overhauled to become more powerful predators, true to their real-life counterparts, with improved stats and new AI behaviors.
 * **[Improved Squids](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_improved_squids)**: Squids blind you in self-defense when attacked! Glow Squids also make you glow temporarily.
 * Several features related to pets and mounts:
   * **[Pet Transfer](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_pet_transfer)**: Pet ownership can be transferred to other players.
+  * **[Pet Finders](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_pet_finder)**: Holding Bones, Raw Fish, or Seeds in your main hand respectively makes your pet Wolves, Cats, and Parrots glow temporarily, allowing you to locate them more easily.
   * Shift-right-clicking a saddled Strider or Pigs removes its Saddle without harming it.
-  * Holding Bones, Raw Fish, or Seeds in your main hand respectively makes your pet Wolves, Cats, and Parrots glow temporarily, allowing you to locate them more easily.
-* When Zombified Piglins become aggressive, they get angry at *everything*—not just their attacker!
+* Creepers are more environmental and drop 100% of the blocks they destroy as items, allowing Creeper craters to be patched more easily!
+* Vexes die when their summoning Evoker is killed.
+* Villagers explode when trying to use beds in the Nether or End.
 
 ### Combat
 
 * Axes are tweaked to be more viable weapons:
   * Axes no longer take double durability damage like other tools when used as a weapon.
-  * Axes can be enchanted with Looting, Fire Aspect, and Knockback. (Note that Looting is mutually exclusive with Fortune and Silk Touch.)
+  * Axes can be enchanted with Looting, Fire Aspect, and Knockback. (Note: Looting is mutually exclusive with Fortune and Silk Touch.)
 * **[Arrow Salvage](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_arrow_salvage)**: Arrows have a chance to **break** upon hitting a block, with a higher chance to break when shot by a mob. However, **all arrows (including those shot by mobs) can be picked up and re-used.**
-* **[Throwable Axes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_axes)**: Axes can be enchanted with craftable **Throwing** and **Recalling** enchantments that allow them to be **thrown as projectiles** and **recalled to your hand** like a certain God of War!
-* **[Throwable Bombs](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_potato)**: Crafting Firework Stars with Glowstone creates a variety of **throwable explosives** based on the other ingredients!
-  * Legal disclaimer: Videogame explosives do not work in real life. Please do not suspend this page lmao
+* Projectile weapons (Bows, Crossbows, Tridents) no longer have random inaccuracy.
 
 ### Items
 
 * **[Tool Embed](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_tool_embed)**: Throwing tools on the ground **embeds them** as static models, which can be used as decoration! Sneak to pick them up.
-* If you can toss a single torch into deep ravines or from sufficiently high places, it will place itself upon landing and illuminate the area.
+* **[Throwable Torches](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_torch)**: If you can toss a single torch into deep ravines or from sufficiently high places, it will place itself upon landing and illuminate the area.
 * **[Repairable Tridents](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_repairable_tridents)**: Tridents can be repaired with Prismarine Shards on an Anvil. (Note: This does not function like standard anvil repair).
-* Ever wanted to show off your cool item? Use `/flex` to print the item you're holding into chat.
-* Place anything on your head with the `/trigger hat` command.
+* Place anything you want on your head with the `/trigger hat` command.
+* Rotten Flesh can be composted in a Composter.
+* Many crafting recipes are tweaked ([Visual Guide](https://imgur.com/a/8PFySNa)):
+  * Most colored blocks can be **re-dyed** or washed back to its default color with **ice**.
+  * Bark, Lanterns, and Chains are more efficient to make them easier to obtain.
+  * Stairs craft 6 stairs instead of 4, match the Stonecutter's efficiency.
 
 ### Blocks
 
 * Ladders can be placed midair without a supporting wall.
-* Throwing 2 sticks at an Armor Stand will give it arms!
+* Throwing 2 sticks at an Armor Stand gives it arms!
+* Sneaking through Sweet Berry Bushes avoids damage from the bush's thorns.
+  * Wearing leggings and boots also lets the player walk through Sweet Berry Bushes without taking damage, at the cost of durability.
+* Boots with Feather Falling no longer trample crops.
+* Lapis Lazuli can be left in an Enchanting Table, stored individually per player. This functions like an Ender Chest, allowing the Lapis to be accessed from any Enchanting Table!
 
-## Quality of Life
+## Custom Content
 
 ### Items
 
-* Many crafting recipes are tweaked ([Visual Guide](https://imgur.com/a/8PFySNa)):
-  * Most colored blocks can be **re-dyed** or washed back to its default color with **ice**.
-  * Bark, Lanterns, and Chains are more efficient to make them easier to obtain.
-  * Stairs craft 6 stairs instead of 4, to match a Stonecutter's efficiency.
+* **[Throwable Axes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_axes)**: Axes can be enchanted with craftable **Throwing** and **Recalling** enchantments that allow them to be **thrown as projectiles** and **recalled to your hand** like a certain God of War!
+* **[Throwable Bombs](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_bombs)**: Crafting Firework Stars with Glowstone creates a variety of **throwable explosives** based on the other ingredients!
 * New crafting recipes are available:
   * Blue Ice can be decompressed into Packed Ice, which in turn can be decompressed normal Ice.
   * Damaged and Chipped Anvils can be repaired by one level by surrounding them with Iron Ingots.
@@ -103,24 +118,14 @@ On Worlds Collide, **experience costs when using anvils do not increase**, no ma
   * Rotten Flesh can be smelted very slowly into Rabbit Hide (which can be crafted into Leather). This works with both Furnaces and Campfires!
   * Chain Armor is craftable with a combination of Iron Ingots and Iron Nuggets, for those looking to add more style to their outfit.
   * Bundles are craftable with Rabbit Hide and String. (Note that this is an *experimental feature*, and Mojang may rework this item—possibly making your items inaccessible—in the future!)
-* Rotten Flesh can be composted in a Composter.
-* Projectile weapons (Bows, Crossbows, Tridents) no longer have random inaccuracy.
 
 ### Creatures
 
-* Creepers are more environmental and drop 100% of the blocks they destroy as items, allowing Creeper craters to be patched more easily!
-* Vexes die when their summoning Evoker is killed.
-* Villagers explode when trying to use beds in the Nether or End.
-
-### Blocks
-
-* Lapis Lazuli can be left in an Enchantment Table, stored individually per player.
-* Sneaking through Sweet Berry Bushes avoids damage from the bush's thorns.
-  * Wearing leggings and boots also lets the player walk through Sweet Berry Bushes without taking damage, at the cost of durability.
-* Boots with Feather Falling can no longer trample crops.
-* Creatures that die in a Campfire appropriately drop their cooked meat variants.
+* **[Shiny Toes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_shiny_toe)**: A fearsome mini-boss known as the **Shiny Toe** roams among the undead horde.
 
 ## Seasonal Events
+
+Seasonal Events are active for the entire month of the holiday. More may be added in the future!
 
 ### Valentine's (February)
 
