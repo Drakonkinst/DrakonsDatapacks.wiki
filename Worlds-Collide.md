@@ -52,36 +52,37 @@ Though not a core part of the Enchanting System Overhaul, these features add qua
 * Anvils can be repaired by surrounding them with Iron Ingots on a Crafting Table
 * Lapis Lazuli can be stored inside an Enchanting Table, unique per-player.
 
-## Other Features
+## Gameplay Tweaks
+
+This section describes other changes that differ from Vanilla systems.
 
 ### General
 
+* **[Player Revive](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_player_revive)**: Players can revive other dead players before they respawn to instantly teleport them back to their death point.
 * Only half of players in the Overworld are required to sleep to skip the night.
 * Upon death, dropped items take 30 minutes to despawn instead of 5 minutes.
 * This server replaces Vanilla advancements with [BlazeandCave's Advancements](https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-1-12/), which provide new gameplay challenges. See **[this list](https://github.com/Drakonkinst/DrakonsDatapacks/wiki/BlazeandCave-Advancements-List)** for a full list of these advancements.
 * Snow layers can pile up into full blocks of Snow over time.
   * Break Snow one layer at a time by right-clicking them with a shovel.
+* **[Restful Sleep](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_restful_sleep)**: Players regenerate when sleeping in a bed.
 
 ### Creatures
 
 * Phantoms are disabled. Sleep is for the weak
-* When Zombified Piglins become aggressive, they get angry at *everything*—not just their attacker!
 * **[Improved Polar Bears](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_polar_bear)**: Polar Bears have been massively overhauled to become more powerful predators, true to their real-life counterparts, with improved stats and new AI behaviors.
 * **[Improved Squids](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_improved_squids)**: Squids blind you in self-defense when attacked! Glow Squids also make you glow temporarily.
-* Several features related to pets and mounts:
-  * **[Pet Transfer](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_pet_transfer)**: Pet ownership can be transferred to other players.
-  * **[Pet Finders](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_pet_finder)**: Holding Bones, Raw Fish, or Seeds in your main hand respectively makes your pet Wolves, Cats, and Parrots glow temporarily, allowing you to locate them more easily.
-  * Shift-right-clicking a saddled Strider or Pigs removes its Saddle without harming it.
+* **[Mob Eating](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_mob_eat)**: Animals now **heal** when fed, and only breed when at full health.
 * Creepers are more environmental and drop 100% of the blocks they destroy as items, allowing Creeper craters to be patched more easily!
 * Vexes die when their summoning Evoker is killed.
+* When Zombified Piglins become aggressive, they get angry at *everything*—not just their attacker!
 * Villagers explode when trying to use beds in the Nether or End.
 
 ### Combat
 
+* **[Arrow Salvage](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_arrow_salvage)**: Arrows have a chance to **break** upon hitting a block, with a higher chance to break when shot by a mob. However, **all arrows (including those shot by mobs) can be picked up and re-used.**
 * Axes are tweaked to be more viable weapons:
   * Axes no longer take double durability damage like other tools when used as a weapon.
   * Axes can be enchanted with Looting, Fire Aspect, and Knockback. (Note: Looting is mutually exclusive with Fortune and Silk Touch.)
-* **[Arrow Salvage](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_arrow_salvage)**: Arrows have a chance to **break** upon hitting a block, with a higher chance to break when shot by a mob. However, **all arrows (including those shot by mobs) can be picked up and re-used.**
 * Projectile weapons (Bows, Crossbows, Tridents) no longer have random inaccuracy.
 
 ### Items
@@ -89,17 +90,18 @@ Though not a core part of the Enchanting System Overhaul, these features add qua
 * **[Tool Embed](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_tool_embed)**: Throwing tools on the ground **embeds them** as static models, which can be used as decoration! Sneak to pick them up.
 * **[Throwable Torches](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_torch)**: If you can toss a single torch into deep ravines or from sufficiently high places, it will place itself upon landing and illuminate the area.
 * **[Repairable Tridents](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_repairable_tridents)**: Tridents can be repaired with Prismarine Shards on an Anvil. (Note: This does not function like standard anvil repair).
-* Place anything you want on your head with the `/trigger hat` command.
+* **[Hats](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_hats)**: Place anything you want on your head with the `/trigger hat` command.
 * Rotten Flesh can be composted in a Composter.
-* Many crafting recipes are tweaked ([Visual Guide](https://imgur.com/a/8PFySNa)):
-  * Most colored blocks can be **re-dyed** or washed back to its default color with **ice**.
+* **[Improved Recipes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_improved_recipes)**: Many crafting recipes are tweaked ([Visual Guide](https://imgur.com/a/8PFySNa))
+  * **[Universal Dyeing](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_universal_dyeing)**: Most colored blocks can be **re-dyed** or washed back to its default color with **ice**.
   * Bark, Lanterns, and Chains are more efficient to make them easier to obtain.
   * Stairs craft 6 stairs instead of 4, match the Stonecutter's efficiency.
 
-### Blocks
+### Building and Utility
 
+* **[Speed Paths](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_speed_paths)**: Players and their mounts move faster over Dirt Paths!
 * Ladders can be placed midair without a supporting wall.
-* Throwing 2 sticks at an Armor Stand gives it arms!
+* **[Armor Stand Utilities](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_armor_stand)**: Throwing 2 sticks at an Armor Stand gives it arms!
 * Sneaking through Sweet Berry Bushes avoids damage from the bush's thorns.
   * Wearing leggings and boots also lets the player walk through Sweet Berry Bushes without taking damage, at the cost of durability.
 * Boots with Feather Falling no longer trample crops.
@@ -107,11 +109,16 @@ Though not a core part of the Enchanting System Overhaul, these features add qua
 
 ## Custom Content
 
+This section covers new content and mechanics that add on to Vanilla systems.
+
 ### Items
 
+* **[Mob Studying](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_spyglass_study)**: Sneak while using a Spyglass to **study mobs and players**, revealing new information!
+* **[Long Fall Boots](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_long_fall)**: Craftable boots that negate ALL fall damage.
 * **[Throwable Axes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_axes)**: Axes can be enchanted with craftable **Throwing** and **Recalling** enchantments that allow them to be **thrown as projectiles** and **recalled to your hand** like a certain God of War!
+* **[Ender Knife](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderknife)**: Swords can be enchanted with **Throwing** like Throwable Axes and a special craftable **Blinking** enchantment that stores Ender Pearls and allows you to blink to your target!
 * **[Throwable Bombs](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_throwable_bombs)**: Crafting Firework Stars with Glowstone creates a variety of **throwable explosives** based on the other ingredients!
-* New crafting recipes are available:
+* **[More Recipes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_more_recipes)** New crafting recipes are available:
   * Blue Ice can be decompressed into Packed Ice, which in turn can be decompressed normal Ice.
   * Damaged and Chipped Anvils can be repaired by one level by surrounding them with Iron Ingots.
   * Charcoal (though not Coal) can be ground into Black Dye.
@@ -119,17 +126,51 @@ Though not a core part of the Enchanting System Overhaul, these features add qua
   * Chain Armor is craftable with a combination of Iron Ingots and Iron Nuggets, for those looking to add more style to their outfit.
   * Bundles are craftable with Rabbit Hide and String. (Note that this is an *experimental feature*, and Mojang may rework this item—possibly making your items inaccessible—in the future!)
 
+### Building and Utility
+
+* **[Modular Boats](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_boats)**: Boats can be attached to each other and equipped with Sails for autonomous travel over the sea!
+
 ### Creatures
 
-* **[Shiny Toes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_shiny_toe)**: A fearsome mini-boss known as the **Shiny Toe** roams among the undead horde.
+* **[Mob Parachutes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_parachute)**: While attaching a lead to a Chicken or Bee, you gain **Slow Falling** which can help avoid fall damage!
+* **[Spider Stomp](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_spider_stomp)**: Most arthropods (Spiders, Cave Spiders, Silverfish) can be squashed by jumping on them with any boots equipped, dealing heavy damage!
 
-## Seasonal Events
+#### Pets
+
+* **[Sniffer Riding](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_sniffer_riding)**: Sniffers can be turned into rideable flying mounts to adventure across the skies.
+* **[Pet Transfer](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_pet_transfer)**: Pet ownership can be transferred to other players.
+* **[Pet Finders](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_pet_finder)**: Holding Bones, Raw Fish, or Seeds in your main hand respectively makes your pet Wolves, Cats, and Parrots glow temporarily, allowing you to locate them more easily.
+* Shift-right-clicking a saddled Strider or Pigs removes its Saddle without harming it.
+
+#### Mini-Bosses
+
+* **[Shiny Toes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_shiny_toe)**: A fearsome elite Zombie known as the **Shiny Toe** roams among the undead horde.
+* **[Revenants](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_revenant)**: A formidable elite Skeleton known as the **Revenant** wanders anywhere Skeletons call home, seeking a worthy opponent.
+
+### Playable Classes
+
+Players can become any one of a number of **[Playable Classes](https://github.com/Drakonkinst/DrakonsDatapacks/wiki/Playable-Classes)** on request. Some playable classes are retired, with this server's pool limited to:
+
+* [Enderman](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_enderman)
+* [Vampire](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_vampire)
+* [Witch](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_witch)
+* [Werewolf](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_werewolf)
+
+More playable classes may be added in the future.
+
+### Seasonal Events
 
 Seasonal Events are active for the entire month of the holiday. More may be added in the future!
 
-### Valentine's (February)
+* **[Valentine's Day](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_valentines)** (February): Collect Heart Capsules and special Valentine Arrows!
+* **[Easter](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_easter_hunt)** (April): Collect unique Easter Eggs and break them open for loot!
+* **[Christmas](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_christmas_horde)** (December): Battle the Christmas Horde for unique custom heads!
 
-### Easter (April)
+### Anomalies
 
-### Christmas (December)
+Known anomalies on the server include, but are not limited to:
+
+* A [deadly sentient sword](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_nightblood) that wants to destroy evil.
+* Snails wandering around halls deep beneath the surface.
+* Unique player abilities and interactions.
 
