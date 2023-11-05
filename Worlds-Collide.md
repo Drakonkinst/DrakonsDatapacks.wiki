@@ -4,10 +4,11 @@
 
 ## Design Philosophy
 
-* Worlds Collide is not quite Vanilla, but a custom flavor of Minecraft that attempts to stay true to Minecraft's look and feel. While new features are introduced to the game, most of them attempt to bring Minecraft's design closer to where I think it should be.
-* Although the server uses mods (server-side-only mods known as plugins), **you don't have to download any special mods** to join the server—though non-hacking client mods are perfectly fine.
-* To maximize player longevity, especially for non-builders, most forms of **automation** are banned, disabled, or otherwise discouraged. While you can get quite far through your own effort, automation tends to make things **too easy** for players: once you set up enough automation for yourself, you (and the rest of the server) hardly need to play the game anymore. As such, I've altered progression so that players will always need to engage with the world in order to get something out of it.
-* Worlds Collide is designed to be accessible to **players of all experience levels**, with some features in place to prevent too much of a power imbalance between new and veteran players. The vast majority of features should be intuitive—while reading this wiki will certainly help, you should always be able to learn as you go!
+* Worlds Collide is not quite Vanilla, but a custom flavor of Minecraft that attempts to stay true to Minecraft's look and feel. While new features are introduced to the game, most of them attempt to bring Minecraft's design closer to where I think it should be. Essentially, it's my definitive version of the game.
+* Although the server uses mods (server-side-only mods known as plugins), **you don't need to download any special mods** to join the server. This makes the server accessible to everyone.
+  * Non-hacking client mods are perfectly acceptable and even encouraged, especially performance-enhancing mods like Sodium and lighting/shader mods like Iris and LambDynamicLights.
+* Most forms of **full automation** are banned, disabled, or otherwise discouraged. While you can get quite far through your own effort, automation tends to make things **too easy** for players: once you set up enough automation for yourself, you (and the rest of the server) hardly need to play the game anymore. As such, I've altered progression so that players will always need to engage with the world in order to get something out of it. This maximizes player longevity, especially for non-builders.
+* Worlds Collide is designed to be accessible to **players of all experience levels**, with some features in place to prevent too much of a power imbalance between new and veteran players. The vast majority of features should be intuitive—reading this wiki certainly helps, though you should always be able to learn as you go!
 
 ## Major Changes
 
@@ -15,24 +16,33 @@
 
 **The End Dimension is strictly off limits for the foreseeable future**. This is primarily to prevent access to the following items:
 
-* **Elytras**: Despite the armor penalty, Elytras tend to make transportation too easy and (especially with gunpowder farms) lead to players simply flying from place to place instead of building roads and infrastructure, which makes the world feel isolated.
+* **Elytras**: Despite the armor penalty, Elytras tend to make transportation too easy and (especially with gunpowder farms) lead to players simply flying from place to place instead of building roads and infrastructure, which makes the world feel isolated. This creates an imbalance between players that have Elytras and players that do not.
 * **Shulker Boxes**: Shulker Boxes tend to make storage systems unnecessary, and are a little too convenient when you can store all of your worldly possessions in an Ender Chest of Shulker Boxes. I'd prefer players to use their Ender Chests wisely and keep most of their items outside of it.
 
 These items may instead be given out as event rewards or distributed at my own discretion, which naturally limits how useful they are instead of allowing players to collect as many as they want.
 
-### Villager Trading
+### Enchanting System
 
-**Villager trades lock in when obtaining a profession, and cannot be re-rolled**. This is primarily to prevent easy trade re-rolls, which can lead to obtaining nearly any enchantment in the game—including **Mending**, which erases the need to repair armor ever again.
+This server overhauls the Vanilla enchanting system to address gameplay balancing issues. Mending is made much **harder to obtain**, with **new avenues** to maintaining gear introduced as viable long-term strategies. New features allow XP to be **saved and used efficiently**. In general, enchanting and maintaining powerful items costs **less experience overall compared to Vanilla**. Cheaper XP costs mean that automated XP farms (which are banned) are not necessary for progression.
 
-With this nerf and banning auto-fishers, access to Mending books is **significantly decreased**. While Mending can still be obtained, not every player will be able to obtain Mending on every piece of gear and will have to use their books wisely. Instead, they'll need to repair their gear the old-fashioned way—which has also received a buff (see below) to make it a viable long-term strategy.
+#### Mending Nerfs
 
-### Enchanting and Repairing
+**Mending** is a powerful enchantment that is far too common in Vanilla, erasing the need to think about durability almost entirely. On this server, Mending is now **extremely rare**, with most common avenues to obtain it severely nerfed. The following changes make Mending harder to obtain:
 
-A major problem with Vanilla Minecraft's enchanting system is that every time an item is enchanted or repaired on an anvil, its experience cost to repair greatly increases—to the point where it costs too much experience, and players are forced to either make new items or find Mending books. This makes anvil repair a severely penalizing strategy—so in Worlds Collide, this is different.
+* **Villager trades lock in once they obtain a profession, and cannot be re-rolled**. This prevents easy trade re-rolls, which can lead to obtaining nearly any enchantment in the game, including **Mending**.
+* Along with Mojang's nerf to autofishers for 1.16, creating them on the server is also banned since it falls under automation.
 
-Now, **experience costs when using anvils do not increase**, no matter how many times you've enchanted or repaired your gear! This makes it much cheaper to craft your perfect gear (provided you have the Enchanted Books), without needing to deal with special strategies to minimize experience cost. Even better, **you can now repair items infinitely on an anvil** using its corresponding resource (Iron Ingots for Iron gear, Diamonds for Diamond gear, etc.) and a small amount of experience! I find this more engaging than simply applying Mending since additional resources are still required to keep your gear in good shape, even after you've made them.
+While Mending can still be obtained with effort, a vast majority of players will not be able to obtain Mending on every single piece of gear, making them use their Mending Books wisely.
 
-In addition, **experience can be stored in your Ender Chest** and kept safe even if you die! See **[Ender Chest XP Storage](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_xp_storage)** for more on this mechanic.
+#### XP Storage
+
+Instead of using XP farms to gain levels whenever you want, our **[Ender Chest XP Storage](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_xp_storage)** feature allows players to **store XP in Ender Chests** and retrieve them later. This means players must work for the XP they gain instead of just using an XP farm, but are not penalized for dying as long as they remember to store their XP. Vast amounts of XP can be accrued over time (though not shared between players) without needing to rely on an XP farm.
+
+#### No Anvil Work Penalties
+
+A major problem with Vanilla Minecraft's enchanting system is that every time an item is enchanted or repaired on an anvil, its experience cost to repair greatly increases—to the point where it costs too much experience, and players are forced to either make new items or find Mending books. This makes anvil repair a severely penalizing strategy.
+
+On Worlds Collide, **experience costs when using anvils do not increase**, no matter how many times you've enchanted or repaired your gear! This makes it much cheaper to craft your perfect gear (provided you have the Enchanted Books), without needing to deal with special strategies to minimize experience cost. Even better, **you can now repair items infinitely on an anvil** using its corresponding resource (Iron Ingots for Iron gear, Diamonds for Diamond gear, etc.) and a small amount of experience! This is more engaging than simply applying Mending since additional resources are still required to keep your gear in good shape, even after you've made them.
 
 ## Other Features
 
@@ -40,7 +50,6 @@ In addition, **experience can be stored in your Ender Chest** and kept safe even
 
 * Only half of players in the Overworld are required to sleep to skip the night.
 * Upon death, dropped items take 30 minutes to despawn instead of 5 minutes.
-  * If they despawn or are destroyed, there is a chance for lost items to re-appear for purchase at **Wandering Traders**.
 * This server replaces Vanilla advancements with [BlazeandCave's Advancements](https://www.planetminecraft.com/data-pack/blazeandcave-s-advancements-pack-1-12/), which provide new gameplay challenges. See **[this list](https://github.com/Drakonkinst/DrakonsDatapacks/wiki/BlazeandCave-Advancements-List)** for a full list of these advancements.
 * Snow layers can pile up into full blocks of Snow over time.
   * Break Snow one layer at a time by right-clicking them with a shovel.
@@ -48,7 +57,6 @@ In addition, **experience can be stored in your Ender Chest** and kept safe even
 ### Creatures
 
 * Phantoms are disabled. Sleep is for the weak
-* **Chickens no longer spontaneously lay Eggs.** Instead, breeding Chicken produces a random number of Eggs (instead of live birth, which Chicken should not be able to do). Chance for Eggs to spawn baby Chicken are increased to balance this out.
 * **[Shiny Toes](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_shiny_toe)**: A fearsome mini-boss known as the **Shiny Toe** roams among the undead horde.
 * **[Improved Squids](https://github.com/Drakonkinst/DrakonsDatapacks/tree/master/datapacks/dc_improved_squids)**: Squids blind you in self-defense when attacked! Glow Squids also make you glow temporarily.
 * Several features related to pets and mounts:
