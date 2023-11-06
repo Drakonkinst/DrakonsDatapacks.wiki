@@ -2,24 +2,50 @@
 
 **Worlds Collide** is my private SMP server, where I combine many of my own [datapacks](https://github.com/Drakonkinst/DrakonsDatapacks) with [Fabric](https://fabricmc.net) plugins to create a unique Vanilla+ experience! The server is whitelisted and by invitation only, so the information in this section is relevant only to its players. This document serves as an introduction to how the server works.
 
-## Design Philosophy
+Make sure to also read the `#rules` channel in our Discord for important policies!
 
-* Worlds Collide is not quite Vanilla, but a custom flavor of Minecraft that attempts to stay true to Minecraft's look and feel. While new features are introduced to the game, most of them attempt to bring Minecraft's design closer to where I think it should be. Essentially, it's my definitive version of the game.
-* Although the server uses mods (server-side-only mods known as plugins), **you don't need to download any special mods** to join the server. This makes the server accessible to everyone.
-  * Non-hacking client mods are perfectly acceptable and even encouraged, especially performance-enhancing mods like Sodium and lighting/shader mods like Iris and LambDynamicLights.
-* Most forms of **full automation** are banned, disabled, or otherwise discouraged. While you can get quite far through your own effort, automation tends to make things **too easy** for players: once you set up enough automation for yourself, you (and the rest of the server) hardly need to play the game anymore. As such, I've altered progression so that players will always need to engage with the world in order to get something out of it. This maximizes player longevity, especially for non-builders.
-* Worlds Collide is designed to be accessible to **players of all experience levels**, with some features in place to prevent too much of a power imbalance between new and veteran players. The vast majority of features should be intuitive—reading this wiki certainly helps, though you should always be able to learn as you go!
+## Design Pillars
+
+### Vanilla Plus
+
+Worlds Collide provides our **definitive version** of the game. This is not quite Vanilla, but a custom flavor of Minecraft that attempts to stay true to Minecraft's look and feel. New features are introduced to bring Minecraft's design closer to where we think it should be. Many of these features are designed to feel intuitive with minimal re-learning required—the idea that Squid ink actually blinds you, or the ability to feed animals to heal them without needing to craft potions.
+
+That said, some features are there just for fun—or at least, because we thought it would be funny.
+
+### Accessible For Everyone
+
+Although the server uses server-side mods and datapacks, **you don't need to download any special mods** yourself in order to play on the server. This makes the server accessible, as you only need a Vanilla client to join. The only caveat is **server resource packs**, which may be introduced in the future. These are installed automatically upon joining, making them easy to integrate without any downloading issues.
+
+However, non-malicious client-side mods are perfectly acceptable and even encouraged, especially performance-boosting mods like [Sodium](https://modrinth.com/mod/sodium) and lighting/shader mods like [Iris](https://modrinth.com/mod/iris) and [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights).
+
+### Longevity
+
+**Players should always need to engage with the world** in order to get something out of it. Some late-game creations or items remove critical aspects of gameplay and make it *too* convenient to get around or gather resources. Once these are obtained, there will be no purpose to playing the game besides building, and non-builder players (though the majority of our players *are* builders) will become bored and leave. This server implements rules and alters progression systems to prevent this outcome.
+
+For example, most forms of **full automation** are banned, disabled, or otherwise discouraged. Automation tends to make things **too easy** for players: once you take the time to set it up, you (and anyone else with access) hardly need to play the game anymore. Instead, you need to gather the resources yourself, which naturally limits the scale of some builds but also encourages trade, collaboration, and gives players new reasons to play the game.
+
+### Smaller Power Imbalance
+
+Worlds Collide is designed to be accessible to **players of all experience levels**, with some features in place to prevent too much of a power imbalance between new and veteran players.
+
+* Banning full automation means newer players can still collect resources that are useful to the overall economy, and not get drowned out by automated farms.
+* The upper end of progression is intentionally capped so that new players are not completely left in the dust.
+* Higher-tier "god equipment" is not always the ideal choice for everyone, which means even veteran players may prefer to stick with lower-tier equipment.
 
 ## Major Changes
+
+These changes massively impact how players approach progression and economy systems on this server.
 
 ### The End Dimension
 
 **The End Dimension is strictly off limits for the foreseeable future**. This is primarily to prevent access to the following items:
 
-* **Elytras**: Despite the armor penalty, Elytras tend to make transportation too easy and (especially with gunpowder farms) lead to players simply flying from place to place instead of building roads and infrastructure, which makes the world feel isolated. This creates an imbalance between players that have Elytras and players that do not.
+* **Elytras**: Despite the armor penalty, Elytras tend to make transportation too easy and (especially with gunpowder farms) lead to players simply flying from place to place instead of building roads and infrastructure, which makes the world feel isolated. This also creates an imbalance between players that have Elytras and players that do not.
 * **Shulker Boxes**: Shulker Boxes tend to make storage systems unnecessary, and are a little too convenient when you can store all of your worldly possessions in an Ender Chest of Shulker Boxes. I'd prefer players to use their Ender Chests wisely and keep most of their items outside of it.
 
 These items may instead be given out as event rewards or distributed at my own discretion, which naturally limits how useful they are instead of allowing players to collect as many as they want.
+
+Other items only obtainable in the End, such as Chorus Fruit, may become obtainable through other means.
 
 ### Enchanting System Overhaul
 
@@ -44,6 +70,7 @@ A major problem with Vanilla Minecraft's enchanting system is that every time an
 
 On Worlds Collide, **experience costs when using anvils do not increase**, no matter how many times you've enchanted or repaired your gear! This makes it much cheaper to craft your perfect gear (provided you have the Enchanted Books), without needing to deal with special strategies to minimize experience cost. Even better, **you can now repair items infinitely on an anvil** using its corresponding resource (Iron Ingots for Iron gear, Diamonds for Diamond gear, etc.) and a small amount of experience! This is more engaging than simply applying Mending since additional resources are still required to keep your gear in good shape, even after you've made them.
 
+Since this is the best way to repair gear on the server, this also introduces a tradeoff for using higher-tier armors and tools: the more powerful the equipment, the more expensive it is to repair (with Netherite Ingots being absurdly expensive). Lower-tier equipment is easier to maintain, which may be the better option for some players.
 
 #### Related Features
 
@@ -54,7 +81,7 @@ Though not a core part of the Enchanting System Overhaul, these features add qua
 
 ## Gameplay Tweaks
 
-This section describes other changes that differ from Vanilla systems.
+This section describes other changes that differ from Vanilla systems. The vast majority of features should be intuitive—reading this wiki certainly helps, though you should always be able to learn as you go!
 
 ### General
 
